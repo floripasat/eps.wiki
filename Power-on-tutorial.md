@@ -1,5 +1,6 @@
 # Using voltage source
 1. Remove jumper from VCC_JTAG connector
+1. Connect structure switch to either SW1 or SW2 connectors
 1. Connect 8.4 V voltage source from +VBat pin to -VBat pin
 1. Connect 4.2 V voltage source from VBat_Common pin to -Vbat pin
 
