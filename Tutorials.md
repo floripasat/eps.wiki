@@ -1,3 +1,8 @@
+# Power-on Using a MSP-FET
+1. Place a jumper in the VCC_JTAG connector
+1. Connect MSP-FET to PC and to the board
+note: This procedure only guarantees that the Microcontroller is properly powered and should only be used in simple electrical/software tests.
+
 # Power-on Using Voltage Source
 1. Remove jumper from VCC_JTAG connector
 1. Connect a structure switch to either SW1 or SW2 connectors
