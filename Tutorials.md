@@ -33,6 +33,7 @@ note: This procedure only guarantees that the Microcontroller is properly powere
 1. Select the appropriate build configuration
     1. Click the arrow next to the hammer icon
     1. Select the appropriate build (use Debug if not specified)
+
     or
     1. Go to Project -> Build Configurations -> Set Active
     1. Select the appropriate build (use Debug if not specified)
@@ -40,8 +41,10 @@ note: This procedure only guarantees that the Microcontroller is properly powere
 1. Connect a MSP-FET to the board
 1. Click Debug
     1. click the green bug icon
+
     or
     1. Go to Run -> Debug
+
     or
     1. Press F11
 
