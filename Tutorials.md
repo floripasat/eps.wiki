@@ -32,8 +32,8 @@ note: This procedure only guarantees that the Microcontroller is properly powere
     1. Click Finish
 1. Select the appropriate build configuration
     1. Click the arrow next to the hammer icon
-    1. Select the appropriate build (use Debug if not specified)<br/>
-    or
+    1. Select the appropriate build (use Debug if not specified)
+    or<br/>
     1. Go to Project -> Build Configurations -> Set Active
     1. Select the appropriate build (use Debug if not specified)
 1. Power-on the EPS board
