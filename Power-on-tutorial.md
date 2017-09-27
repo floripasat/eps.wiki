@@ -7,6 +7,8 @@
 # Using batteries
 1. Remove jumper from VCC_JTAG connector
 1. Connect a structure switch to either SW1 or SW2 connectors
+1. Charge two batteries using a battery charger
+1. Balance the batteries if necessary
 1. Connect one battery to each connector in the EPS-batteries board taking caution of the polarities
 1. Connect the EPS-batteries board to the EPS board
  
