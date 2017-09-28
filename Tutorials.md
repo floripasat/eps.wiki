@@ -16,6 +16,7 @@ note: This procedure only guarantees that the Microcontroller is properly powere
 1. Charge two batteries using a battery charger
 1. Balance the batteries if necessary
 1. Connect one battery to each connector in the EPS-batteries board taking caution of the polarities
+1. Connect insulators to the battery mechanical connectors in the EPS Board
 1. Connect the EPS-batteries board to the EPS board
 1. Verify if the Vbus and Vbus1 leds are on
 
