@@ -60,4 +60,4 @@ This task configures the external ADC that reads temperatures from several RTDs 
     * Set Data Ouput Rate to 40 SPS
 * IDAC0 Register
     * Set DOUT/̅D̅R̅D̅Y to only Data Out mode
-    * Set excitation current sources magnitude to \micro A
+    * Set excitation current sources magnitude to 100 µA
