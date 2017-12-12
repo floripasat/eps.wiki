@@ -81,3 +81,8 @@ This task configures the external ADC that reads temperatures from several RTDs 
 * IDAC0 Register
     * Set DOUT/D̅R̅D̅Y̅ to only Data Out mode
     * Set excitation current sources magnitude to 100 µA
+
+## System Initialization
+
+This task sets the initial state for the regulators and the LMC555. The regulators are enabled/disabled based on the energy level of the batteries, and the LMC555 is kept disabled.
+
