@@ -42,3 +42,22 @@ This task configures the batteries monitor registers via one-wire protocol. The 
     * Set the discharging overcurrent threshold to 7.5 A
 * Accumulated Current Register
     * Set initial charge to 3 Ah (fully charged). This configuration is run only once during the satellite lifetime.
+
+## External ADC Configuration
+
+This task configures the external ADC that reads temperatures from several RTDs placed on the batteries and other strategic points in the satellite.
+
+* MUX0 Register
+    * Turn off the burn-out current source
+* Vbias Register
+    * Disable Vbias
+* MUX1
+    * Turn internal reference generator always on
+    * Select external 0 reference
+    * Select normal operation mode
+* SYS0 Register
+    * Set PGA gain to 1
+    * Set Data Ouput Rate to 40 SPS
+* IDAC0 Register
+    * Set DOUT/̅D̅R̅D̅Y to only Data Out mode
+    * Set excitation current sources magnitude to \micro A
