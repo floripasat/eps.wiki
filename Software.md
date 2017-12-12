@@ -59,5 +59,5 @@ This task configures the external ADC that reads temperatures from several RTDs 
     * Set PGA gain to 1
     * Set Data Ouput Rate to 40 SPS
 * IDAC0 Register
-    * Set DOUT/̅D̅R̅D̅Y to only Data Out mode
+    * Set DOUT/D̅R̅D̅Y̅ to only Data Out mode
     * Set excitation current sources magnitude to 100 µA
