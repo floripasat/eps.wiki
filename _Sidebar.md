@@ -9,44 +9,44 @@
 * [Example 3](https://github.com/floripasat/eps/wiki)
 * [Example 4](https://github.com/floripasat/eps/wiki)
 
-## External Hardware
+### External Hardware
 
-## Software
+### Software
 
-### MCU Configuration
+* MCU Configuration
 
-### Battery Monitor Configuration
+* Battery Monitor Configuration
 
-### External ADC Configuration
+* External ADC Configuration
 
-### System Initialization
+* System Initialization
 
-### Batteries Monitor Measurements
+* Batteries Monitor Measurements
 
-### Batteries Temperatures Measurements
+* Batteries Temperatures Measurements
 
-### Measure EPS-Beacon Current
+* Measure EPS-Beacon Current
 
-### Measure Main Bus Voltage
+* Measure Main Bus Voltage
 
-### Measure Boost Output Voltage
+* Measure Boost Output Voltage
 
-### Measure MCU Internal Temperature
+* Measure MCU Internal Temperature
 
-### Execute Batteries Temperature Control Algorithm
+* Execute Batteries Temperature Control Algorithm
 
-### Send Data to Beacon
+* Send Data to Beacon
 
-### Execute Energy Level Algorithm
+* Execute Energy Level Algorithm
 
-### Actuate on Regulators
+* Actuate on Regulators
 
-### Send Data to OBDH
+* Send Data to OBDH
 
-### Measure Solar Panels Currents
+* Measure Solar Panels Currents
 
-### Measure Solar Panels Voltage
+* Measure Solar Panels Voltage
 
-### Calculate Solar Panels Measurements Mean
+* Calculate Solar Panels Measurements Mean
 
-### Execute MPPT Algorithm 
+* Execute MPPT Algorithm 
