@@ -40,3 +40,5 @@ This task configures the batteries monitor registers via one-wire protocol. The 
     * Set the short-circuit current threshold to 15 A
     * Set the charging overcurrent threshold to 5 A
     * Set the discharging overcurrent threshold to 7.5 A
+* Accumulated Current Register
+    * Set initial charge to 3 Ah (fully charged). This configuration is run only once during the satellite lifetime.
