@@ -11,7 +11,7 @@
 
 ### External Hardware
 
-### Software
+### [Software](https://github.com/floripasat/eps/wiki/Software)
 
 * MCU Configuration
 
