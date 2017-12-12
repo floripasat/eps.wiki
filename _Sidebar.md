@@ -17,7 +17,7 @@
 
 * [Battery Monitor Configuration](https://github.com/floripasat/eps/wiki/Software#batteries-monitor-configuration)
 
-* External ADC Configuration
+* [External ADC Configuration](https://github.com/floripasat/eps/wiki/Software#external-adc-configuration)
 
 * System Initialization
 
