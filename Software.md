@@ -23,3 +23,20 @@
     * TA1.0 100 milliseconds interrupt
     * TB0.1 - TB0.3 500 kHz PWM signal
     * TA1.1 - TA1.2 50 kHz PWM signal
+
+## Batteries Monitor Configuration
+
+This task configures the batteries monitor registers via one-wire protocol. The configuration sets thresholds and the batteries initial state of charge. The registers are configured as follows:
+
+* Protection Register
+    * Enable charge and discharge
+* Protector Threshold Register
+    * Set the overvoltage threshold to ~4.26 V
+* Status Register
+    * Clear all flags
+* Control Register
+    * Set the undervoltage threshold to 2.60 V
+* Overcurrent Thresholds Register
+    * Set the short-circuit current threshold to 15 A
+    * Set the charging overcurrent threshold to 5 A
+    * Set the discharging overcurrent threshold to 7.5 A
