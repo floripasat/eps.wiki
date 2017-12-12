@@ -15,7 +15,7 @@
 
 * [MCU Configuration](https://github.com/floripasat/eps/wiki/Software#mcu-configuration)
 
-* Battery Monitor Configuration
+* [Battery Monitor Configuration](https://github.com/floripasat/eps/wiki/Software#batteries-monitor-configuration)
 
 * External ADC Configuration
 
