@@ -13,7 +13,7 @@
 
 ### [Software](https://github.com/floripasat/eps/wiki/Software)
 
-* MCU Configuration
+* [MCU Configuration](https://github.com/floripasat/eps/wiki/Software#mcu-configuration)
 
 * Battery Monitor Configuration
 
