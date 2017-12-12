@@ -10,16 +10,16 @@
     * UCA0 at 4800 bps for the beacon communication
     * UCA2 at 115200 bps for debugging
 * ADC
-    * 2.5 V External eeference
+    * 2.5 V External reference
 * SPI
     * UCA1
-    * Master oode
+    * Master mode
     * 1 MHz
 * I<sup>2</sup>C
     * Slave mode
     * Own address 0x48
 * Timers
     * TA0.0 1 second interrupt
-    * TA1.0 100 milliseconds interruot
+    * TA1.0 100 milliseconds interrupt
     * TB0.1 - TB0.3 500 kHz PWM signal
     * TA1.1 - TA1.2 50 kHz PWM signal
