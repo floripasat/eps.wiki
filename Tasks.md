@@ -7,7 +7,7 @@
 * [EPS-Beacon Current Measurement](https://github.com/floripasat/eps/wiki/Tasks#eps-beacon-current-measurement)
 * [Main Bus Voltage Measurement](https://github.com/floripasat/eps/wiki/Tasks#main-bus-voltage-measurement)
 * [Solar Panels Boosts Output Voltage Measurement](https://github.com/floripasat/eps/wiki/Tasks#solar-panels-boosts-output-voltage-measurement)
-* Measure MCU Internal Temperature
+* [MCU Internal Temperature Measurement](https://github.com/floripasat/eps/wiki/Tasks#mcu-internal-temperature-measurement)
 * Execute Batteries Temperature Control Algorithm
 * Send Data to Beacon
 * Execute Energy Level Algorithm
@@ -117,4 +117,8 @@ In this task the EPS MCU uses the internal ADC to read a voltage proportional to
 ## Solar Panels Boosts Output Voltage Measurement
 
 In this task the EPS MCU uses the internal ADC to read a voltage proportional to the Solar Panels Boosts Output voltage. The conversion is started by setting a bit in the MCU registers. The code then waits for the conversion to finish and reads the result from the memory.
+
+## MCU Internal Temperature Measurement
+
+In this task the EPS MCU uses the internal ADC to read a voltage proportional to its own temperature, using the internal temperature sensor. The conversion is started by setting a bit in the MCU registers. The code then waits for the conversion to finish and reads the result from the memory.
 
