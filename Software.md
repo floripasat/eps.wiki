@@ -1,1 +1,1 @@
-The EPS PCB has a MSP430F6659 microcontroller to control all the EPS tasks. The programming language used is C. All software was developed in the [Code Composer Studio IDE](http://www.ti.com/tool/CCSTUDIO). The EPS software uses timers to control software flow.
+The EPS PCB has a [MSP430F6659](http://www.ti.com/product/MSP430F6659) microcontroller to control all the EPS tasks. The programming language used is C. All software was developed in the [Code Composer Studio IDE](http://www.ti.com/tool/CCSTUDIO). The EPS software uses timers to control software flow.
