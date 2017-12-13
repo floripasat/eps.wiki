@@ -9,7 +9,7 @@
 * [Solar Panels Boosts Output Voltage Measurement](https://github.com/floripasat/eps/wiki/Tasks#solar-panels-boosts-output-voltage-measurement)
 * [MCU Internal Temperature Measurement](https://github.com/floripasat/eps/wiki/Tasks#mcu-internal-temperature-measurement)
 * [Batteries Temperature Control Algorithm Execution](https://github.com/floripasat/eps/wiki/Tasks#batteries-temperature-control-algorithm-execution)
-* Send Data to Beacon
+* [Send Data to Beacon](https://github.com/floripasat/eps/wiki/Tasks#send-data-to-beacon)
 * Execute Energy Level Algorithm
 * Actuate on Regulators
 * Send Data to OBDH
@@ -125,4 +125,8 @@ In this task the EPS MCU uses the internal ADC to read a voltage proportional to
 ## Batteries Temperature Control Algorithm Execution
 
 In this task the EPS MCU generates a PWM signal with duty cycle proportional to a PI controller output, based on the temperature measurements. This PWM signal is used to control the drivers that deliver power to the batteries heaters.
+
+## Send Data to Beacon
+
+In this task the EPS MCU packs the Beacon data into a FSP data packet and sends it to the Beacon MCU.
 
