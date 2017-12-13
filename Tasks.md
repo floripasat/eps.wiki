@@ -1,7 +1,7 @@
 * [MCU Configuration](https://github.com/floripasat/eps/wiki/Tasks#mcu-configuration)
 * [Battery Monitor Configuration](https://github.com/floripasat/eps/wiki/Tasks#batteries-monitor-configuration)
 * [External ADC Configuration](https://github.com/floripasat/eps/wiki/Tasks#external-adc-configuration)
-* [System Initialization](https://www.youtube.com/playlist?list=PLpuDUpB0osJmZQ0a3n6imXirSu0QAZIqF)
+* [System Initialization](https://github.com/floripasat/eps/wiki/Tasks#system-initialization)
 * Batteries Monitor Measurements
 * Batteries Temperatures Measurements
 * Measure EPS-Beacon Current
