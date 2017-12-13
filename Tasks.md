@@ -13,7 +13,7 @@
 * [Energy Level Algorithm Execution](https://github.com/floripasat/eps/wiki/Tasks#energy-level-algorithm-execution)
 * [Regulators Actuation](https://github.com/floripasat/eps/wiki/Tasks#regulators-actuation)
 * [Send Data to OBDH](https://github.com/floripasat/eps/wiki/Tasks#send-data-to-obdh)
-* Measure Solar Panels Currents
+* [Solar Panels Currents Measurement](https://github.com/floripasat/eps/wiki/Tasks#solar-panels-currents-measurements)
 * Measure Solar Panels Voltage
 * Calculate Solar Panels Measurements Mean
 * Execute MPPT Algorithm 
@@ -141,4 +141,8 @@ In this task the EPS MCU turns on/off the OBDH and the payload regulator based o
 ## Send Data to OBDH
 
 In this task the EPS MCU packets the full data packet into a FSP data packet and sends it to OBDH.
+
+## Solar Panels Currents Measurements
+
+In this task the EPS MCU uses the internal ADC to read a voltage proportional to the solar panel current. To start a conversion, a bit is set in the MSP registers. The code waits until the conversion is done and reads the result from the memory. This procedure is repeated to each solar panel.
 
