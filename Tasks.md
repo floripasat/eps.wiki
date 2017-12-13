@@ -13,8 +13,8 @@
 * [Energy Level Algorithm Execution](https://github.com/floripasat/eps/wiki/Tasks#energy-level-algorithm-execution)
 * [Regulators Actuation](https://github.com/floripasat/eps/wiki/Tasks#regulators-actuation)
 * [Send Data to OBDH](https://github.com/floripasat/eps/wiki/Tasks#send-data-to-obdh)
-* [Solar Panels Currents Measurement](https://github.com/floripasat/eps/wiki/Tasks#solar-panels-currents-measurements)
-* Measure Solar Panels Voltage
+* [Solar Panels Currents Measurements](https://github.com/floripasat/eps/wiki/Tasks#solar-panels-currents-measurements)
+* [Solar Panels Voltages Measurements](https://github.com/floripasat/eps/wiki/Tasks#solar-panels-voltage-measurements)
 * Calculate Solar Panels Measurements Mean
 * Execute MPPT Algorithm 
 
@@ -145,4 +145,8 @@ In this task the EPS MCU packets the full data packet into a FSP data packet and
 ## Solar Panels Currents Measurements
 
 In this task the EPS MCU uses the internal ADC to read a voltage proportional to the solar panel current. To start a conversion, a bit is set in the MSP registers. The code waits until the conversion is done and reads the result from the memory. This procedure is repeated to each solar panel.
+
+## Solar Panels Voltages Measurements
+
+In this task the EPS MCU uses the internal ADC to read a voltage proportional to a solar panel pair voltage. To start a conversion, a bit is set in the MSP registers. The code waits until the conversion is done and reads the result from the memory. This procedure is repeated to each solar panel pair.
 
