@@ -16,7 +16,7 @@
 * [Solar Panels Currents Measurements](https://github.com/floripasat/eps/wiki/Tasks#solar-panels-currents-measurements)
 * [Solar Panels Voltages Measurements](https://github.com/floripasat/eps/wiki/Tasks#solar-panels-voltages-measurements)
 * [Solar Panels Measurements Mean Calculation](https://github.com/floripasat/eps/wiki/Tasks#solar-panels-measurements-mean-calculation)
-* Execute MPPT Algorithm 
+* [MPPT Algorithm Execution](https://github.com/floripasat/eps/wiki/Tasks#mppt-algorithm-execution)
 
 ## MCU Configuration
 
@@ -153,4 +153,8 @@ In this task the EPS MCU uses the internal ADC to read a voltage proportional to
 ## Solar Panels Measurements Mean Calculation
 
 After ten measurements are done, the EPS MCU calculates the mean of the measurements, to acquire a better value.
+
+## MPPT Algorithm Execution
+
+The P&O algorithm will determine if the voltage should be increased or decreased and will actuate on the Boosts PWM accordingly. If the voltage needs to be increased, the duty cycle is decreased. Similarly, if the voltage needs to decreased, the duty cycle is increased.
 
