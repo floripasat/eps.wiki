@@ -12,4 +12,5 @@
 ### External Hardware
 
 ### [Software](https://github.com/floripasat/eps/wiki/Software)
+* [Diagrams](https://github.com/floripasat/eps/wiki/Diagrams)
 * [Tasks](https://github.com/floripasat/eps/wiki/Tasks)
