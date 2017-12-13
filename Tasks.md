@@ -8,7 +8,7 @@
 * [Main Bus Voltage Measurement](https://github.com/floripasat/eps/wiki/Tasks#main-bus-voltage-measurement)
 * [Solar Panels Boosts Output Voltage Measurement](https://github.com/floripasat/eps/wiki/Tasks#solar-panels-boosts-output-voltage-measurement)
 * [MCU Internal Temperature Measurement](https://github.com/floripasat/eps/wiki/Tasks#mcu-internal-temperature-measurement)
-* [Batteries Temperature Control Algorithm Execution](https://github.com/floripasat/eps/wiki/Tasks#battery-temperature-control-algorithm-execution)
+* [Batteries Temperature Control Algorithm Execution](https://github.com/floripasat/eps/wiki/Tasks#batteries-temperature-control-algorithm-execution)
 * Send Data to Beacon
 * Execute Energy Level Algorithm
 * Actuate on Regulators
