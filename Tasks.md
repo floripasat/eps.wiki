@@ -2,7 +2,7 @@
 * [Battery Monitor Configuration](https://github.com/floripasat/eps/wiki/Tasks#batteries-monitor-configuration)
 * [External ADC Configuration](https://github.com/floripasat/eps/wiki/Tasks#external-adc-configuration)
 * [System Initialization](https://github.com/floripasat/eps/wiki/Tasks#system-initialization)
-* Batteries Monitor Measurements
+* [Batteries Monitor Measurements](https://github.com/floripasat/eps/wiki/Tasks#batteries-monitor-measurements
 * Batteries Temperatures Measurements
 * Measure EPS-Beacon Current
 * Measure Main Bus Voltage
@@ -85,4 +85,20 @@ This task configures the external ADC that reads temperatures from several RTDs 
 ## System Initialization
 
 This task sets the initial state for the regulators and the LMC555. The regulators are enabled/disabled based on the energy level of the batteries, and the LMC555 is kept disabled.
+
+## Batteries Monitor Measurements
+
+In this task the EPS MCU reads the following variables from the Batteries Monitor:
+* Batteries average current
+* Batteries current
+* Batteries monitor temperature
+* Batteries voltages
+* Batteries accumulated current
+* Batteries monitor protection register
+* Batteries monitor status register
+* Batteries monitor cycle counter
+* Batteries monitor remaining active absolute capacity register
+* Batteries monitor remaining standby absolute capacity register
+* Batteries monitor remaining active relative capacity register
+* Batteries monitor remaining standby relative capacity register
 
