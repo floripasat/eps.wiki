@@ -65,7 +65,7 @@ This task configures the batteries monitor registers via one-wire protocol. The 
 * Accumulated Current Register
     * Set initial charge to 3 Ah (fully charged). This configuration is run only once during the satellite lifetime.
 
-[Back To Top](https://github.com/floripasat/eps/wiki/Tasks/#)
+[Back To Top](https://github.com/floripasat/eps/wiki/Tasks#)
 
 ## External ADC Configuration
 
