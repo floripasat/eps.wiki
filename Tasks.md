@@ -10,7 +10,7 @@
 * [MCU Internal Temperature Measurement](https://github.com/floripasat/eps/wiki/Tasks#mcu-internal-temperature-measurement)
 * [Batteries Temperature Control Algorithm Execution](https://github.com/floripasat/eps/wiki/Tasks#batteries-temperature-control-algorithm-execution)
 * [Send Data to Beacon](https://github.com/floripasat/eps/wiki/Tasks#send-data-to-beacon)
-* Execute Energy Level Algorithm
+* [Energy Level Algorithm Execution](https://github.com/floripasat/eps/wiki/Tasks#energy-level-algorithm-execution)
 * Actuate on Regulators
 * Send Data to OBDH
 * Measure Solar Panels Currents
@@ -129,4 +129,8 @@ In this task the EPS MCU generates a PWM signal with duty cycle proportional to 
 ## Send Data to Beacon
 
 In this task the EPS MCU packs the Beacon data into a FSP data packet and sends it to the Beacon MCU.
+
+## Energy Level Algorithm Execution
+
+In this task the EPS MCU executes an algorithm to determine the energy level of the satellite, based on the remaining charge in the batteries.
 
