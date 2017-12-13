@@ -136,5 +136,5 @@ In this task the EPS MCU executes an algorithm to determine the energy level of 
 
 ## Regulators Actuation
 
-In this task the EPS MCU turns on/off the OBDH and the payload regulator based on the energy level determine in the [Energy Level Algorithm Execution](https://github.com/floripasat/eps/wiki/Tasks#energy-level-algorithm-execution)
+In this task the EPS MCU turns on/off the OBDH and the payload regulator based on the energy level determined in the [Energy Level Algorithm Execution](https://github.com/floripasat/eps/wiki/Tasks#energy-level-algorithm-execution). The enable/disable procedure is done by simply setting/clearing GPIO pins.
 
