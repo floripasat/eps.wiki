@@ -3,7 +3,7 @@
 * [External ADC Configuration](https://github.com/floripasat/eps/wiki/Tasks#external-adc-configuration)
 * [System Initialization](https://github.com/floripasat/eps/wiki/Tasks#system-initialization)
 * [Batteries Monitor Measurements](https://github.com/floripasat/eps/wiki/Tasks#batteries-monitor-measurements)
-* Batteries Temperatures Measurements
+* [Temperature Measurements](https://github.com/floripasat/eps/wiki/Tasks#temperature-measurements)
 * Measure EPS-Beacon Current
 * Measure Main Bus Voltage
 * Measure Boost Output Voltage
@@ -101,4 +101,8 @@ In this task the EPS MCU reads the following variables from the Batteries Monito
 * Batteries monitor remaining standby absolute capacity register
 * Batteries monitor remaining active relative capacity register
 * Batteries monitor remaining standby relative capacity register
+
+## Temperature Measurements
+
+In this task the EPS MCU configures the channel to be read and attaches the current sources to the channel to be read, then it sends the start conversion command and wait until the conversion is completed. Then it sends the read command and reads the temperature from the external ADC. This process is repeated for all the channels.
 
