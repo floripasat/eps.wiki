@@ -11,7 +11,7 @@
 * [Batteries Temperature Control Algorithm Execution](https://github.com/floripasat/eps/wiki/Tasks#batteries-temperature-control-algorithm-execution)
 * [Send Data to Beacon](https://github.com/floripasat/eps/wiki/Tasks#send-data-to-beacon)
 * [Energy Level Algorithm Execution](https://github.com/floripasat/eps/wiki/Tasks#energy-level-algorithm-execution)
-* Actuate on Regulators
+* [Regulators Actuation](https://github.com/floripasat/eps/wiki/Tasks#regulators-actuation)
 * Send Data to OBDH
 * Measure Solar Panels Currents
 * Measure Solar Panels Voltage
@@ -133,4 +133,8 @@ In this task the EPS MCU packs the Beacon data into a FSP data packet and sends 
 ## Energy Level Algorithm Execution
 
 In this task the EPS MCU executes an algorithm to determine the energy level of the satellite, based on the remaining charge in the batteries.
+
+## Regulators Actuation
+
+In this task the EPS MCU turns on/off the OBDH and the payload regulator based on the energy level determine in the [Energy Level Algorithm Execution](https://github.com/floripasat/eps/wiki/Tasks#energy-level-algorithm-execution)
 
