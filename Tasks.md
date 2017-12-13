@@ -4,7 +4,7 @@
 * [System Initialization](https://github.com/floripasat/eps/wiki/Tasks#system-initialization)
 * [Batteries Monitor Measurements](https://github.com/floripasat/eps/wiki/Tasks#batteries-monitor-measurements)
 * [Temperature Measurements](https://github.com/floripasat/eps/wiki/Tasks#temperature-measurements)
-* [Measure EPS-Beacon Current](https://github.com/floripasat/eps/wiki/Tasks/_edit#eps-beacon-current-measurement)
+* [EPS-Beacon Current Measurement](https://github.com/floripasat/eps/wiki/Tasks#eps-beacon-current-measurement)
 * Measure Main Bus Voltage
 * Measure Boost Output Voltage
 * Measure MCU Internal Temperature
