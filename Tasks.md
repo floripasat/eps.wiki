@@ -15,7 +15,7 @@
 * [Send Data to OBDH](https://github.com/floripasat/eps/wiki/Tasks#send-data-to-obdh)
 * [Solar Panels Currents Measurements](https://github.com/floripasat/eps/wiki/Tasks#solar-panels-currents-measurements)
 * [Solar Panels Voltages Measurements](https://github.com/floripasat/eps/wiki/Tasks#solar-panels-voltages-measurements)
-* Calculate Solar Panels Measurements Mean
+* [Solar Panels Measurements Mean Calculation](https://github.com/floripasat/eps/wiki/Tasks#solar-panels-measurements-mean-calculation)
 * Execute MPPT Algorithm 
 
 ## MCU Configuration
@@ -149,4 +149,8 @@ In this task the EPS MCU uses the internal ADC to read a voltage proportional to
 ## Solar Panels Voltages Measurements
 
 In this task the EPS MCU uses the internal ADC to read a voltage proportional to a solar panel pair voltage. To start a conversion, a bit is set in the MSP registers. The code waits until the conversion is done and reads the result from the memory. This procedure is repeated to each solar panel pair.
+
+## Solar Panels Measurements Mean Calculation
+
+After ten measurements are done, the EPS MCU calculates the mean of the measurements, to acquire a better value.
 
