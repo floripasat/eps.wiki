@@ -14,7 +14,7 @@
 * [Regulators Actuation](https://github.com/floripasat/eps/wiki/Tasks#regulators-actuation)
 * [Send Data to OBDH](https://github.com/floripasat/eps/wiki/Tasks#send-data-to-obdh)
 * [Solar Panels Currents Measurements](https://github.com/floripasat/eps/wiki/Tasks#solar-panels-currents-measurements)
-* [Solar Panels Voltages Measurements](https://github.com/floripasat/eps/wiki/Tasks#solar-panels-voltage-measurements)
+* [Solar Panels Voltages Measurements](https://github.com/floripasat/eps/wiki/Tasks#solar-panels-voltages-measurements)
 * Calculate Solar Panels Measurements Mean
 * Execute MPPT Algorithm 
 
