@@ -12,7 +12,7 @@
 * [Send Data to Beacon](https://github.com/floripasat/eps/wiki/Tasks#send-data-to-beacon)
 * [Energy Level Algorithm Execution](https://github.com/floripasat/eps/wiki/Tasks#energy-level-algorithm-execution)
 * [Regulators Actuation](https://github.com/floripasat/eps/wiki/Tasks#regulators-actuation)
-* Send Data to OBDH
+* [Send Data to OBDH](https://github.com/floripasat/eps/wiki/Tasks#send-data-to-obdh)
 * Measure Solar Panels Currents
 * Measure Solar Panels Voltage
 * Calculate Solar Panels Measurements Mean
@@ -137,4 +137,8 @@ In this task the EPS MCU executes an algorithm to determine the energy level of 
 ## Regulators Actuation
 
 In this task the EPS MCU turns on/off the OBDH and the payload regulator based on the energy level determined in the [Energy Level Algorithm Execution](https://github.com/floripasat/eps/wiki/Tasks#energy-level-algorithm-execution). The enable/disable procedure is done by simply setting/clearing GPIO pins.
+
+## Send Data to OBDH
+
+In this task the EPS MCU packets the full data packet into a FSP data packet and sends it to OBDH.
 
