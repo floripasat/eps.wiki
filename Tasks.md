@@ -5,7 +5,7 @@
 * [Batteries Monitor Measurements](https://github.com/floripasat/eps/wiki/Tasks#batteries-monitor-measurements)
 * [Temperature Measurements](https://github.com/floripasat/eps/wiki/Tasks#temperature-measurements)
 * [EPS-Beacon Current Measurement](https://github.com/floripasat/eps/wiki/Tasks#eps-beacon-current-measurement)
-* Measure Main Bus Voltage
+* [Main Bus Voltage Measurement](https://github.com/floripasat/eps/wiki/Tasks#main-bus-voltage-measurement)
 * Measure Boost Output Voltage
 * Measure MCU Internal Temperature
 * Execute Batteries Temperature Control Algorithm
@@ -109,4 +109,8 @@ In this task the EPS MCU configures the channel to be read and attaches the curr
 ## EPS-Beacon Current Measurement
 
 In this task the EPS MCU uses the internal ADC to read a voltage proportional to the EPS-Beacon regulator output current. The conversion is started by setting a bit in the MCU registers. The code then waits for the conversion to finish and reads the result from the memory.
+
+## Main Bus Voltage Measurement
+
+In this task the EPS MCU uses the internal ADC to read a voltage proportional to the Main Bus voltage. The conversion is started by setting a bit in the MCU registers. The code then waits for the conversion to finish and reads the result from the memory.
 
