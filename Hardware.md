@@ -36,7 +36,7 @@ The measurement circuits are used to generate a voltage proportional to the vari
 
 The main component of the solar panels currents measurement circuit is the [MAX9934TAUA+](https://datasheets.maximintegrated.com/en/ds/MAX9934.pdf) current sense amplifier. It generates an output current proportional to the differential input voltage. The gain is 25 µA/mV. To make the measurements possible, the current goes through 50 mΩ, 0.5 % resistors, connected to the inputs of the amplifier, and the outputs are connected to 3.3 kΩ resistors. The output voltage of the circuit is given by:
 
-![](http://www.sciweavers.org/tex2img.php?eq=V_%7Bout%7D%20%3D%20I_%7Bsense%7D%5Ccdot%20R_%7Bsense%7D%5Ccdot%20G%5Ccdot%20R_%7Bout%7D&bc=Transparent&fc=Black&im=png&fs=12&ff=arev&edit=0)
+> V<sub>out</sub> = I<sub>sense</sub> ⋅ R<sub>sense</sub> ⋅ G ⋅ R<sub>out</sub>
 
 ### EPS-Beacon Current
 
@@ -47,3 +47,4 @@ This measurement takes place at the output of the EPS-Beacon regulator. It also 
 The MCU consists of a CPU, RAM Memory and Flash Memory (used for program storage and non-volatile status registers). The chosen MCU is a low power 16-bit RISC ([MSP430F6659IPZ](http://www.ti.com/lit/ds/symlink/msp430f6659.pdf)) from Texas Instruments. It contains seven power consumption operation modes, four 16-bit timers, 12-bit ADC and DAC, six universal serial communication interfaces (USCIs), a real-time clock (RTC) block and up to 74 I/O pins.
 It uses a [ECS-.327-12.5-34S-TR](http://www.ecsxtal.com/store/pdf/ECX_34S.pdf) 32.768kHz external crystal and a [581-CX3225CA32DHSSCC](http://www.mouser.com/ds/2/40/cx3225ca_e-1076342.pdf) 32MHz external crystal. 
 To generate the voltage reference for the MCU internal ADC the EPS uses a [595-REF5025AQDRQ1](http://www.ti.com/lit/ds/symlink/ref5025a-q1.pdf) chip.
+
