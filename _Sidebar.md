@@ -1,6 +1,6 @@
 ## [Home](https://github.com/floripasat/eps/wiki)
 
-## Hardware
+## [Hardware](https://github.com/floripasat/eps/wiki/Hardware)
 
 ### First Section
 
