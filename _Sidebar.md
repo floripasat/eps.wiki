@@ -9,7 +9,7 @@
 * [Example 3](https://github.com/floripasat/eps/wiki)
 * [Example 4](https://github.com/floripasat/eps/wiki)
 
-### External Hardware
+### [External Hardware](https://github.com/floripasat/eps/wiki/External-Hardware)
 
 ## [Software](https://github.com/floripasat/eps/wiki/Software)
 * [Diagrams](https://github.com/floripasat/eps/wiki/Diagrams)
