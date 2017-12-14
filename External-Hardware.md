@@ -11,11 +11,15 @@ There are five [P110](https://gomspace.com/UserFiles/Subsystems/datasheet/gs-ds-
 |    Power   |        Maximum Power        | 2270 |         | 2400 |  mW  |
 | Efficiency |                             | 29.8 |    30   | 30.2 |   %  |
 
+[Back to Top](https://github.com/floripasat/eps/wiki/External-Hardware#)
+
 ## Batteries Board
 
 ![](https://github.com/floripasat/eps/blob/master/images/batteries_board.png)
 
 The FloripaSat batteries are not on the EPS PCB due to size restrictions. An auxiliary PCB contains the batteries and it is connected to the the EPS PCB using a power header. The Batteries,  [ICR18650-30B](http://gamma.spb.ru/media/pdf/liion-lipolymer-lifepo4-akkumulyatory/ICR18650-30B.pdf),  are two lithium-ion connected in series that supply up to 22.2 Wh. The batteries are fixed in the batteries PCB by a 18650 battery holder. Also, a mechanical holder is placed over the batteries and screwed to the board. One heater is placed around each battery.
+
+[Back to Top](https://github.com/floripasat/eps/wiki/External-Hardware#)
 
 ## Batteries Charger
 
@@ -30,4 +34,6 @@ The EPS subsystem has an external batteries charger to recharge the batteries be
 |    Vsns   | 113.6 |   125   | 137.5 |  mV  |
 |    Ireg   | 1.385 |   1.52  | 1.677 |   A  |
 |   Iterm   |  293  |   170   |   48  |  mA  |
+
+[Back to Top](https://github.com/floripasat/eps/wiki/External-Hardware#)
 
