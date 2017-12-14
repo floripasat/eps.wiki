@@ -6,7 +6,7 @@ The EPC PCB is composed mainly by the following components:
     * [EPS-Beacon current](https://github.com/floripasat/eps/wiki/Hardware#eps-beacon-current)
     * [Solar panels voltages](https://github.com/floripasat/eps/wiki/Hardware#solar-panels-voltages)
     * [Boost converters output voltage](https://github.com/floripasat/eps/wiki/Hardware#boost-converters-output-voltage)
-    * Main power bus voltage(https://github.com/floripasat/eps/wiki/Hardware#main-power-bus-voltage)
+    * [Main power bus voltage](https://github.com/floripasat/eps/wiki/Hardware#main-power-bus-voltage)
 * Batteries Control Circuit
     * Batteries monitor
     * Batteries charger
