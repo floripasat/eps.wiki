@@ -15,4 +15,19 @@ There are five [P110](https://gomspace.com/UserFiles/Subsystems/datasheet/gs-ds-
 
 ![](https://github.com/floripasat/eps/blob/master/images/batteries_board.png)
 
-The FloripaSat batteries are not on the EPS PCB due to size restrictions. An auxiliary PCB contains the batteries and it is connected to the the EPS PCB using a power header. The Batteries,  ICR18650-30B,  are two lithium-ion connected in series that supply up to 22.2Wh. The batteries are fixed in the batteries PCB by a 18650 battery holder. Also, a mechanical holder is placed over the batteries and screwed to the board. One heater is placed around each battery.
+The FloripaSat batteries are not on the EPS PCB due to size restrictions. An auxiliary PCB contains the batteries and it is connected to the the EPS PCB using a power header. The Batteries,  [ICR18650-30B](http://gamma.spb.ru/media/pdf/liion-lipolymer-lifepo4-akkumulyatory/ICR18650-30B.pdf),  are two lithium-ion connected in series that supply up to 22.2 Wh. The batteries are fixed in the batteries PCB by a 18650 battery holder. Also, a mechanical holder is placed over the batteries and screwed to the board. One heater is placed around each battery.
+
+## Batteries Charger
+
+![](https://github.com/floripasat/eps/blob/master/images/batteries_charger_board.png)
+
+The EPS subsystem has an external batteries charger to recharge the batteries before the flight. The board uses a [BQ2057wsn](http://www.ti.com/lit/ds/symlink/bq2057t.pdf) chip that controls the batteries charging procedure. The External Batteries Charger PCB shall be connected to the EPS PCB using wires in the headers. The Table below shows the charger parameters and procedure to perform batteries charging through this PCB.
+
+| Parameter |  Min  | Typical |  Max  | Unit |
+|:---------:|:-----:|:-------:|:-----:|:----:|
+|    Vcc    |  4.5  |         |   15  |   V  |
+|     Vo    | 8.317 |   8.4   | 8.484 |   V  |
+|    Vsns   | 113.6 |   125   | 137.5 |  mV  |
+|    Ireg   | 1.385 |   1.52  | 1.677 |   A  |
+|   Iterm   |  293  |   170   |   48  |  mA  |
+
