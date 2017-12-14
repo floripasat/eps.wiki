@@ -3,10 +3,10 @@ The EPC PCB is composed mainly by the following components:
 * [Solar panels MPPT-Boost converters](https://github.com/floripasat/eps/wiki/Hardware#mppt-boost-converters)
 * [Measurement Circuits](https://github.com/floripasat/eps/wiki/Hardware#measurement-circuits)
     * [Solar panels currents](https://github.com/floripasat/eps/wiki/Hardware#solar-panels-currents)
+    * [EPS-Beacon current](https://github.com/floripasat/eps/wiki/Hardware#eps-beacon-current)
     * Solar panels voltages
     * Boost converters output voltage
     * Main power bus voltage
-    * EPS-Beacon current
 * Batteries Control Circuit
     * Batteries monitor
     * Batteries charger
@@ -37,6 +37,10 @@ The measurement circuits are used to generate a voltage proportional to the vari
 The main component of the solar panels currents measurement circuit is the [MAX9934TAUA+](https://datasheets.maximintegrated.com/en/ds/MAX9934.pdf) current sense amplifier. It generates an output current proportional to the differential input voltage. The gain is 25 µA/mV. To make the measurements possible, the current goes through 50 mΩ, 0.5 % resistors, connected to the inputs of the amplifier, and the outputs are connected to 3.3 kΩ resistors. The output voltage of the circuit is given by:
 
 ![](http://www.sciweavers.org/tex2img.php?eq=V_%7Bout%7D%20%3D%20I_%7Bsense%7D%5Ccdot%20R_%7Bsense%7D%5Ccdot%20G%5Ccdot%20R_%7Bout%7D&bc=Transparent&fc=Black&im=png&fs=12&ff=arev&edit=0)
+
+### EPS-Beacon Current
+
+This measurement takes place at the output of the EPS-Beacon regulator. It also uses a [MAX9934TAUA+](https://datasheets.maximintegrated.com/en/ds/MAX9934.pdf) current sense amplifier, but with a shunt resistor of 75 mΩ, 0.5 % and the output connected to a 4.02 kΩ resistor.
 
 ## MCU
 
