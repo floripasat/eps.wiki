@@ -6,7 +6,7 @@ The EPC PCB is composed mainly by the following components:
     * [EPS-Beacon current](https://github.com/floripasat/eps/wiki/Hardware#eps-beacon-current)
     * [Solar panels voltages](https://github.com/floripasat/eps/wiki/Hardware#solar-panels-voltages)
     * [Boost converters output voltage](https://github.com/floripasat/eps/wiki/Hardware#boost-converters-output-voltage)
-    * Main power bus voltage
+    * Main power bus voltage(https://github.com/floripasat/eps/wiki/Hardware#main-power-bus-voltage)
 * Batteries Control Circuit
     * Batteries monitor
     * Batteries charger
@@ -51,6 +51,10 @@ The solar panels voltage measurement circuit is composed by a voltage divider an
 ### Boost Converters Output Voltage
 
 The boost converters output voltage measurement circuit very similar to the [solar panels voltages measurement circuit](https://github.com/floripasat/eps/wiki/Hardware#solar-panels-voltages), with the exception that the voltage divider is composed by a 300 kΩ resistor and an 100 kΩ resistor.
+
+### Main Power Bus Voltage
+
+The main power bus voltage measurement circuit is identical to the [boost converters output voltage measurement circuit](https://github.com/floripasat/eps/wiki/Hardware#boost-converters-output-voltage)
 
 ## MCU
 
