@@ -4,7 +4,7 @@ The EPC PCB is composed mainly by the following components:
 * [Measurement Circuits](https://github.com/floripasat/eps/wiki/Hardware#measurement-circuits)
     * [Solar panels currents](https://github.com/floripasat/eps/wiki/Hardware#solar-panels-currents)
     * [EPS-Beacon current](https://github.com/floripasat/eps/wiki/Hardware#eps-beacon-current)
-    * Solar panels voltages
+    * [Solar panels voltages](https://github.com/floripasat/eps/wiki/Hardware#solar-panels-voltages)
     * Boost converters output voltage
     * Main power bus voltage
 * Batteries Control Circuit
@@ -41,6 +41,12 @@ The main component of the solar panels currents measurement circuit is the [MAX9
 ### EPS-Beacon Current
 
 This measurement takes place at the output of the EPS-Beacon regulator. It also uses a [MAX9934TAUA+](https://datasheets.maximintegrated.com/en/ds/MAX9934.pdf) current sense amplifier, but with a shunt resistor of 75 mΩ, 0.5 % and the output connected to a 4.02 kΩ resistor.
+
+### Solar Panels Voltages
+
+The solar panels voltage measurement circuit is composed by a voltage divider and an op-amp in a buffer configuration. The voltage divider is composed of a 93.1 kΩ resistor and an 100 kΩ resistor. The op-amp is a [TLV341AIDBVR](http://www.ti.com/lit/ds/symlink/tlv341.pdf) chip. The output voltage is given by:
+
+> V<sub>out</sub> = V<sub>sp</sub> ⋅ R<sub>2</sub> / (R<sub>1</sub> + R<sub>2</sub>)
 
 ## MCU
 
