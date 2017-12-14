@@ -2,7 +2,7 @@ The EPC PCB is composed mainly by the following components:
 
 * [Solar panels MPPT-Boost converters](https://github.com/floripasat/eps/wiki/Hardware#mppt-boost-converters)
 * [Measurement Circuits](https://github.com/floripasat/eps/wiki/Hardware#measurement-circuits)
-    * Solar panels currents
+    * [Solar panels currents](https://github.com/floripasat/eps/wiki/Hardware#solar-panels-currents)
     * Solar panels voltages
     * Boost converters output voltage
     * Main power bus voltage
