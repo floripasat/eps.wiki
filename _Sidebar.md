@@ -11,6 +11,10 @@
 
 ### [External Hardware](https://github.com/floripasat/eps/wiki/External-Hardware)
 
+* [Solar Panels](https://github.com/floripasat/eps/wiki/External-Hardware#solar-panels)
+* [Batteries Board](https://github.com/floripasat/eps/wiki/External-Hardware#batteries-board)
+* [Batteries Charger](https://github.com/floripasat/eps/wiki/External-Hardware#batteries-charger)
+
 ## [Software](https://github.com/floripasat/eps/wiki/Software)
 * [Diagrams](https://github.com/floripasat/eps/wiki/Diagrams)
 * [Tasks](https://github.com/floripasat/eps/wiki/Tasks)
