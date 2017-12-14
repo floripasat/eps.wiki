@@ -4,4 +4,4 @@ The Electrical Power System has been designed to harvest, store and distribute e
 
 ## How to use the EPS PCB
 
-To use the EPS PCB the board needs to be properly powered-on and the code needs to be flashed to the MCU. To accomplish this the [Build and Upload tutorial](https://github.com/floripasat/eps/wiki/Tutorials#power-on-using-a-msp-fet) should be followed, along with one of the [Power-on tutorials](https://github.com/floripasat/eps/wiki/Tutorials#power-on-using-a-msp-fet).
+To use the EPS PCB the board needs to be properly powered-on and the code needs to be flashed to the MCU. To accomplish this the [Build and Upload tutorial](https://github.com/floripasat/eps/wiki/Tutorials#build-and-upload) should be followed, along with one of the [Power-on tutorials](https://github.com/floripasat/eps/wiki/Tutorials#power-on-using-a-msp-fet).
