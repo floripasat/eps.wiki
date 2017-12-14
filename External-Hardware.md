@@ -10,3 +10,9 @@ There are five [P110](https://gomspace.com/UserFiles/Subsystems/datasheet/gs-ds-
 |   Current  | Current at  Optimal Voltage |  490 |         |  508 |  mA  |
 |    Power   |        Maximum Power        | 2270 |         | 2400 |  mW  |
 | Efficiency |                             | 29.8 |    30   | 30.2 |   %  |
+
+## Batteries Board
+
+![](https://github.com/floripasat/eps/blob/master/images/batteries_board.png)
+
+The FloripaSat batteries are not on the EPS PCB due to size restrictions. An auxiliary PCB contains the batteries and it is connected to the the EPS PCB using a power header. The Batteries,  ICR18650-30B,  are two lithium-ion connected in series that supply up to 22.2Wh. The batteries are fixed in the batteries PCB by a 18650 battery holder. Also, a mechanical holder is placed over the batteries and screwed to the board. One heater is placed around each battery.
