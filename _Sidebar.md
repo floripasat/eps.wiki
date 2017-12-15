@@ -2,6 +2,8 @@
 
 ## [Hardware](https://github.com/floripasat/eps/wiki/Hardware)
 
+### [Interfaces](https://github.com/floripasat/eps/wiki/Interfaces)
+
 ### First Section
 
 * [Example](https://github.com/floripasat/eps/wiki)
