@@ -2,7 +2,7 @@ The EPS module is connected to other modules using the PC104 connector. The sola
 
 ## Solar Panels Connectors
 
-<table style="width:100%">
+<table>
     <tr>
         <th rowspan="5"><img src="https://github.com/floripasat/eps/blob/master/images/solar_panels_connectors.png" width=250></th>
         <th> Number </th> 
@@ -33,7 +33,7 @@ The EPS module is connected to other modules using the PC104 connector. The sola
 
 Kill-Switches Connectors
 
-<table style="width:100%">
+<table>
     <tr>
         <th rowspan="7"><img src="https://github.com/floripasat/eps/blob/master/images/kill_switches_connectors.png" width=250></th>
         <th> Number </th> 
@@ -74,7 +74,7 @@ Kill-Switches Connectors
 
 ## External Batteries Charger Connector
 
-<table style="width:100%">
+<table>
     <tr>
         <th rowspan="5"><img src="https://github.com/floripasat/eps/blob/master/images/external_batteries_charger_connector.png" width=250></th>
         <th> Number </th> 
@@ -101,6 +101,37 @@ Kill-Switches Connectors
         <td align="center"> PGND </td>
         <td align="center"> Power Ground </td>
     </tr>
-</table> 
+</table>
+
+## Remove Before Flight Connector
+
+<table>
+    <tr>
+        <th rowspan="5"><img src="https://github.com/floripasat/eps/blob/master/images/RBF_connector.png" width=250></th>
+        <th> Number </th> 
+        <th> Name </th>
+        <th> Description </th>
+    </tr>
+    <tr>
+        <td align="center"> 1 </td>
+        <td align="center"> +RBF </td>
+        <td align="center"> Connected to +Vbat </td>
+    </tr>
+    <tr>
+        <td align="center"> 2 </td>
+        <td align="center"> +RBF </td>
+        <td align="center"> Connected to +Vbat </td>
+    </tr>
+    <tr>
+        <td align="center"> 3 </td>
+        <td align="center"> -RBF </td>
+        <td align="center"> Connected to mosfet gate </td>
+    </tr>
+    <tr>
+        <td align="center"> 4 </td>
+        <td align="center"> -RBF </td>
+        <td align="center"> Connected to mosfet gate </td>
+    </tr>
+</table>
 
 
