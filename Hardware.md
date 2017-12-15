@@ -16,7 +16,6 @@ The EPC PCB is composed mainly by the following components:
 * [MCU](https://github.com/floripasat/eps/wiki/Hardware#mcu)
 * [Separation Switches](https://github.com/floripasat/eps/wiki/Hardware#separation-switches)
 * [Voltage Regulators](https://github.com/floripasat/eps/wiki/Hardware#voltage-regulators)
-* Interfaces
 
 The following block diagram shows how the main components are distributed:
 
