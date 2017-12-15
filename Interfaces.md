@@ -269,4 +269,55 @@ Kill-Switches Connectors
     </tr>
 </table>
 
+## Batteries Heaters Connector
+
+<table>
+    <tr>
+        <th rowspan="9"><img src="https://github.com/floripasat/eps/blob/master/images/batteries_heater_connector.png" width=250></th>
+        <th> Number </th> 
+        <th> Name </th>
+        <th> Description </th>
+    </tr>
+    <tr>
+        <td align="center"> 1 </td>
+        <td align="center"> Vmain_power </td>
+        <td align="center"> Heater 1 positive connection </td>
+    </tr>
+    <tr>
+        <td align="center"> 2 </td>
+        <td align="center"> Vmain_power </td>
+        <td align="center"> Heater 1 positive connection </td>
+    </tr>
+    <tr>
+        <td align="center"> 3 </td>
+        <td align="center"> -Heater1 </td>
+        <td align="center"> Heater 1 negative connection </td>
+    </tr>
+    <tr>
+        <td align="center"> 4 </td>
+        <td align="center"> -Heater1 </td>
+        <td align="center"> Heater 1 negative connection </td>
+    </tr>
+    <tr>
+        <td align="center"> 5 </td>
+        <td align="center"> Vmain_power </td>
+        <td align="center"> Heater 2 positive connection </td>
+    </tr>
+    <tr>
+        <td align="center"> 6 </td>
+        <td align="center"> Vmain_power </td>
+        <td align="center"> Heater 2 positive connection </td>
+    </tr>
+    <tr>
+        <td align="center"> 7 </td>
+        <td align="center"> -Heater2 </td>
+        <td align="center"> Heater 2 negative connection </td>
+    </tr>
+    <tr>
+        <td align="center"> 8 </td>
+        <td align="center"> -Heater2 </td>
+        <td align="center"> Heater 2 negative connection </td>
+    </tr>
+</table>
+
 
