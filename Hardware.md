@@ -96,7 +96,7 @@ To power the payload, a [TPS5430QDDARQ1](http://www.ti.com/lit/ds/symlink/tps543
 
 OBDH and the main radio are powered by [TPS5410QDRQ1](http://www.ti.com/lit/ds/symlink/tps5410-q1.pdf) regulator, with an output voltage of 3.3 V and 1 A current capability. The EPS can enable/disable this regulator.
 
-The antenna deployment system has a dedicated regulator ([TPS5420QDRQ1])(http://www.ti.com/lit/ds/symlink/tps5420-q1.pdf), with 3.3 V output voltage and 2 A current capability. This regulator is always on.
+The antenna deployment system has a dedicated regulator ([TPS5420QDRQ1](http://www.ti.com/lit/ds/symlink/tps5420-q1.pdf)), with 3.3 V output voltage and 2 A current capability. This regulator is always on.
 
 Finally, each PA is powered by its own regulator [TPS54540QDDARQ1](http://www.ti.com/lit/ds/symlink/tps5420-q1.pdf), with an output voltage of 5 V and 5 A current capabiity. The Beacon MCU controls its PA regulator enable/disable function and the OBDH MCU controls the main radio PA regulator enable/disable function.
 
