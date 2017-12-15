@@ -12,7 +12,7 @@ The EPC PCB is composed mainly by the following components:
     * [Heaters](https://github.com/floripasat/eps/wiki/Hardware#heaters)
     * [RTDs](https://github.com/floripasat/eps/wiki/Hardware#rtds)
     * [External ADC](https://github.com/floripasat/eps/wiki/Hardware#external-adc)
-    * Heaters drivers
+    * [Heaters drivers](https://github.com/floripasat/eps/wiki/Hardware#heaters-drivers)
 * [MCU](https://github.com/floripasat/eps/wiki/Hardware#mcu)
 * Separation Switches
 * Voltage Regulators
@@ -79,4 +79,9 @@ The resistance temperature detectors are special resistors whose resistance are 
 ### External ADC
 
 The [ADS1248](http://www.ti.com/lit/ds/symlink/ads1248.pdf) chip generates a precise reference current to the RTDs, and samples the voltage proportional to the temperature established over the sensors. This voltage is converted to digital data and sent to the MCU via SPI protocol.
+
+### Heaters Drivers
+
+The drivers are chopper converters controlled by the MCU, with a PWM frequency of 50 kHz. The switches of the chopper converters are [Si4010DY](http://www.vishay.com/docs/62915/si4010dy.pdf) mosfets.
+
 
