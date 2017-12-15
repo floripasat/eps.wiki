@@ -134,4 +134,78 @@ Kill-Switches Connectors
     </tr>
 </table>
 
+## RTDs Connectors
+
+<table>
+    <tr>
+        <th rowspan="17"><img src="https://github.com/floripasat/eps/blob/master/images/RTDs_connectors.png" width=250></th>
+        <th><\th>
+        <th colspan="2"> RTD1 </th>
+        <th colspan="2"> RTD2 </th>
+    </tr>
+    <tr>
+        <th> Number </th> 
+        <th> Name </th>
+        <th> Description </th>
+        <th> Name </th>
+        <th> Description </th>
+    </tr>
+    <tr>
+        <td align="center"> 1 </td>
+        <td align="center"> RTD6 </td>
+        <td align="center"> RTD6 positive<br> connection </td>
+        <td align="center"> RTD0 </td>
+        <td align="center"> RTD0 positive<br> connection </td>
+    </tr>
+    <tr>
+        <td align="center"> 2 </td>
+        <td align="center"> RTD common </td>
+        <td align="center"> RTD negative<br> connection </td>
+        <td align="center"> RTD common </td>
+        <td align="center"> RTD negative<br> connection </td>
+    </tr>
+    <tr>
+        <td align="center"> 3 </td>
+        <td align="center"> RTD2 </td>
+        <td align="center"> RTD2 positive<br> connection </td>
+        <td align="center"> RTD1 </td>
+        <td align="center"> RTD1 positive<br> connection </td>
+    </tr>
+    <tr>
+        <td align="center"> 4 </td>
+        <td align="center"> RTD common </td>
+        <td align="center"> RTD negative<br> connection </td>
+        <td align="center"> RTD common </td>
+        <td align="center"> RTD negative<br> connection </td>
+    </tr>
+    <tr>
+        <td align="center"> 5 </td>
+        <td align="center"> RTD3 </td>
+        <td align="center"> RTD3 positive<br> connection </td>
+        <td align="center"> RTD4 </td>
+        <td align="center"> RTD4 positive<br> connection </td>
+    </tr>
+    <tr>
+        <td align="center"> 6 </td>
+        <td align="center"> RTD common </td>
+        <td align="center"> RTD negative<br> connection </td>
+        <td align="center"> RTD common </td>
+        <td align="center"> RTD negative<br> connection </td>
+    </tr>
+    <tr>
+        <td align="center"> 7 </td>
+        <td align="center"> NTC </td>
+        <td align="center"> Batteries charger<br> NTC connection </td>
+        <td align="center"> RTD5 </td>
+        <td align="center"> RTD5 positive<br> connection </td>
+    </tr>
+    <tr>
+        <td align="center"> 8 </td>
+        <td align="center"> RTD common </td>
+        <td align="center"> RTD negative<br> connection </td>
+        <td align="center"> RTD common </td>
+        <td align="center"> RTD negative<br> connection </td>
+    </tr>
+</table>
+
 
