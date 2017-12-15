@@ -7,9 +7,7 @@ The EPC PCB is composed mainly by the following components:
     * [Solar panels voltages](https://github.com/floripasat/eps/wiki/Hardware#solar-panels-voltages)
     * [Boost converters output voltage](https://github.com/floripasat/eps/wiki/Hardware#boost-converters-output-voltage)
     * [Main power bus voltage](https://github.com/floripasat/eps/wiki/Hardware#main-power-bus-voltage)
-* Batteries Control Circuit
-    * Batteries monitor
-    * Batteries charger
+* [Batteries Control Circuit](https://github.com/floripasat/eps/wiki/Hardware#batteries-control-circuit)
 * Heaters Control Circuit
     * Heaters
     * RTDs
@@ -61,4 +59,8 @@ The main power bus voltage measurement circuit is identical to the [boost conver
 The MCU consists of a CPU, RAM Memory and Flash Memory (used for program storage and non-volatile status registers). The chosen MCU is a low power 16-bit RISC ([MSP430F6659IPZ](http://www.ti.com/lit/ds/symlink/msp430f6659.pdf)) from Texas Instruments. It contains seven power consumption operation modes, four 16-bit timers, 12-bit ADC and DAC, six universal serial communication interfaces (USCIs), a real-time clock (RTC) block and up to 74 I/O pins.
 It uses a [ECS-.327-12.5-34S-TR](http://www.ecsxtal.com/store/pdf/ECX_34S.pdf) 32.768kHz external crystal and a [581-CX3225CA32DHSSCC](http://www.mouser.com/ds/2/40/cx3225ca_e-1076342.pdf) 32MHz external crystal. 
 To generate the voltage reference for the MCU internal ADC the EPS uses a [595-REF5025AQDRQ1](http://www.ti.com/lit/ds/symlink/ref5025a-q1.pdf) chip.
+
+## Batteries Control Circuit
+
+The FloripaSat batteries are monitored by the [DS2775](https://datasheets.maximintegrated.com/en/ds/DS2775-DS2778.pdf) chip. It measures several parameters and sends them to the EPS MCU via one-wire protocol. Also it automatically protects the batteries against short-circuits, overvoltage and undervoltage situations by switching two mosfets ([FDS6898AZ](http://www.mouser.com/ds/2/149/FDS6898AZ-1008427.pdf)).
 
