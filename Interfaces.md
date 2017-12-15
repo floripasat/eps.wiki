@@ -31,4 +31,45 @@ The EPS module is connected to other modules using the PC104 connector. The sola
     </tr>
 </table> 
 
+Kill-Switches Connectors
+
+<table style="width:100%">
+    <tr>
+        <th rowspan="7"><img src="https://github.com/floripasat/eps/blob/master/images/kill_switches_connectors.png" width=250></th>
+        <th> Number </th> 
+        <th> Name </th>
+        <th> Description </th>
+    </tr>
+    <tr>
+        <td align="center"> 1 </td>
+        <td align="center"> Common Kill Switch </td>
+        <td align="center"> Mosfet Gate Connection </td>
+    </tr>
+    <tr>
+        <td align="center"> 2 </td>
+        <td align="center"> Common Kill Switch </td>
+        <td align="center"> Mosfet Gate Connection </td>
+    </tr>
+    <tr>
+        <td align="center"> 3 </td>
+        <td align="center"> NO Kill Switch </td>
+        <td align="center"> +Vbat connection </td>
+    </tr>
+    <tr>
+        <td align="center"> 4 </td>
+        <td align="center"> NO Kill Switch </td>
+        <td align="center"> +Vbat connection </td>
+    </tr>
+    <tr>
+        <td align="center"> 5 </td>
+        <td align="center"> NC Kill Switch </td>
+        <td align="center"> PGND pull-down connection </td>
+    </tr>
+    <tr>
+        <td align="center"> 6 </td>
+        <td align="center"> NC Kill Switch </td>
+        <td align="center"> PGND pull-down connection </td>
+    </tr>
+</table> 
+
 
