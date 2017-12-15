@@ -320,4 +320,283 @@ Kill-Switches Connectors
     </tr>
 </table>
 
+## PC104
+
+<table>
+    <tr>
+        <th colspan="4"> H1 (internal) </th>
+        <th colspan="4"> H2 (external) </th>
+    </tr>
+    <tr>
+        <th> Pin Nº </th>
+        <th> Pin Name </th>
+        <th> Pin Nº </th>
+        <th> Pin Name </th>
+        <th> Pin Nº </th>
+        <th> Pin Name </th>
+        <th> Pin Nº </th>
+        <th> Pin Name </th>
+    </tr>
+    <tr>
+        <th> 1 </th>
+        <td align="center"> GND </td>
+        <th> 2 </th>
+        <td align="center"> GND </td>
+        <th> 1 </th>
+        <td align="center"> GND </td>
+        <th> 2 </th>
+        <td align="center"> GND </td>
+    </tr>
+    <tr>
+        <th> 3 </th>
+        <td align="center"> GND </td>
+        <th> 4 </th>
+        <td align="center"> GND </td>
+        <th> 3 </th>
+        <td align="center"> GND </td>
+        <th> 4 </th>
+        <td align="center"> GND </td>
+    </tr>
+    <tr>
+        <th> 5 </th>
+        <td align="center"> </td>
+        <th> 6 </th>
+        <td align="center"> </td>
+        <th> 5 </th>
+        <td align="center"> BUS6 </td>
+        <th> 6 </th>
+        <td align="center"> </td>
+    </tr>
+    <tr>
+        <th> 7 </th>
+        <td align="center"> </td>
+        <th> 8 </th>
+        <td align="center"> </td>
+        <th> 7 </th>
+        <td align="center"> </td>
+        <th> 8 </th>
+        <td align="center"> </td>
+    </tr>
+    <tr>
+        <th> 9 </th>
+        <td align="center"> </td>
+        <th> 10 </th>
+        <td align="center"> Beacon PA regulator enable </td>
+        <th> 9 </th>
+        <td align="center"> </td>
+        <th> 10 </th>
+        <td align="center"> </td>
+    </tr>
+    <tr>
+        <th> 11 </th>
+        <td align="center"> </td>
+        <th> 12 </th>
+        <td align="center"> Main Radio PA regulator enable </td>
+        <th> 11 </th>
+        <td align="center"> </td>
+        <th> 12 </th>
+        <td align="center"> </td>
+    </tr>
+    <tr>
+        <th> 13 </th>
+        <td align="center"> </td>
+        <th> 14 </th>
+        <td align="center"> </td>
+        <th> 13 </th>
+        <td align="center"> </td>
+        <th> 14 </th>
+        <td align="center"> </td>
+    </tr>
+    <tr>
+        <th> 15 </th>
+        <td align="center"> </td>
+        <th> 16 </th>
+        <td align="center"> </td>
+        <th> 15 </th>
+        <td align="center"> </td>
+        <th> 16 </th>
+        <td align="center"> </td>
+    </tr>
+    <tr>
+        <th> 17 </th>
+        <td align="center"> </td>
+        <th> 18 </th>
+        <td align="center"> </td>
+        <th> 17 </th>
+        <td align="center"> </td>
+        <th> 18 </th>
+        <td align="center"> </td>
+    </tr>
+    <tr>
+        <th> 19 </th>
+        <td align="center"> </td>
+        <th> 20 </th>
+        <td align="center"> </td>
+        <th> 19 </th>
+        <td align="center"> </td>
+        <th> 20 </th>
+        <td align="center"> </td>
+    </tr>
+    <tr>
+        <th> 21 </th>
+        <td align="center"> </td>
+        <th> 22 </th>
+        <td align="center"> </td>
+        <th> 21 </th>
+        <td align="center"> </td>
+        <th> 22 </th>
+        <td align="center"> </td>
+    </tr>
+    <tr>
+        <th> 23 </th>
+        <td align="center"> </td>
+        <th> 24 </th>
+        <td align="center"> </td>
+        <th> 23 </th>
+        <td align="center"> </td>
+        <th> 24 </th>
+        <td align="center"> </td>
+    </tr>
+    <tr>
+        <th> 25 </th>
+        <td align="center"> </td>
+        <th> 26 </th>
+        <td align="center"> </td>
+        <th> 25 </th>
+        <td align="center"> Payload regulator output </td>
+        <th> 26 </th>
+        <td align="center"> Payload regulator output </td>
+    </tr>
+    <tr>
+        <th> 27 </th>
+        <td align="center"> </td>
+        <th> 28 </th>
+        <td align="center"> </td>
+        <th> 27 </th>
+        <td align="center"> EPS-Beacon regulator output </td>
+        <th> 28 </th>
+        <td align="center"> EPS-Beacon regulator output </td>
+    </tr>
+    <tr>
+        <th> 29 </th>
+        <td align="center"> GND </td>
+        <th> 30 </th>
+        <td align="center"> GND </td>
+        <th> 29 </th>
+        <td align="center"> GND </td>
+        <th> 30 </th>
+        <td align="center"> GND </td>
+    </tr>
+    <tr>
+        <th> 31 </th>
+        <td align="center"> GND </td>
+        <th> 32 </th>
+        <td align="center"> GND </td>
+        <th> 31 </th>
+        <td align="center"> GND </td>
+        <th> 32 </th>
+        <td align="center"> GND </td>
+    </tr>
+    <tr>
+        <th> 33 </th>
+        <td align="center"> </td>
+        <th> 34 </th>
+        <td align="center"> </td>
+        <th> 33 </th>
+        <td align="center"> </td>
+        <th> 34 </th>
+        <td align="center"> </td>
+    </tr>
+    <tr>
+        <th> 35 </th>
+        <td align="center"> </td>
+        <th> 36 </th>
+        <td align="center"> </td>
+        <th> 35 </th>
+        <td align="center"> Antenna regulator output</td>
+        <th> 36 </th>
+        <td align="center"> Antenna regulator output </td>
+    </tr>
+    <tr>
+        <th> 37 </th>
+        <td align="center"> </td>
+        <th> 38 </th>
+        <td align="center"> </td>
+        <th> 37 </th>
+        <td align="center"> </td>
+        <th> 38 </th>
+        <td align="center"> </td>
+    </tr>
+    <tr>
+        <th> 39 </th>
+        <td align="center"> </td>
+        <th> 40 </th>
+        <td align="center"> </td>
+        <th> 39 </th>
+        <td align="center"> </td>
+        <th> 40 </th>
+        <td align="center"> </td>
+    </tr>
+    <tr>
+        <th> 41 </th>
+        <td align="center"> BUS0 SDA </td>
+        <th> 42 </th>
+        <td align="center"> </td>
+        <th> 41 </th>
+        <td align="center"> </td>
+        <th> 42 </th>
+        <td align="center"> </td>
+    </tr>
+    <tr>
+        <th> 43 </th>
+        <td align="center"> BUS0 SCL </td>
+        <th> 44 </th>
+        <td align="center"> </td>
+        <th> 43 </th>
+        <td align="center"> </td>
+        <th> 44 </th>
+        <td align="center"> </td>
+    </tr>
+    <tr>
+        <th> 45 </th>
+        <td align="center"> OBDH regulator output </td>
+        <th> 46 </th>
+        <td align="center"> OBDH regulator output </td>
+        <th> 45 </th>
+        <td align="center"> Main power bus </td>
+        <th> 46 </th>
+        <td align="center"> Main power bus </td>
+    </tr>
+    <tr>
+        <th> 47 </th>
+        <td align="center"> Payload regulator output </td>
+        <th> 48 </th>
+        <td align="center"> Payload regulator output </td>
+        <th> 47 </th>
+        <td align="center"> </td>
+        <th> 48 </th>
+        <td align="center"> </td>
+    </tr>
+    <tr>
+        <th> 49 </th>
+        <td align="center"> Main radio PA regulator output </td>
+        <th> 50 </th>
+        <td align="center"> Main radio PA regulator output </td>
+        <th> 49 </th>
+        <td align="center"> </td>
+        <th> 50 </th>
+        <td align="center"> </td>
+    </tr>
+    <tr>
+        <th> 51 </th>
+        <td align="center"> Beacon PA regulator output </td>
+        <th> 52 </th>
+        <td align="center"> Beacon PA regulator output </td>
+        <th> 51 </th>
+        <td align="center"> </td>
+        <th> 52 </th>
+        <td align="center"> </td>
+    </tr>
+</table>
+
 
