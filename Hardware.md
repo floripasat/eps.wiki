@@ -11,7 +11,7 @@ The EPC PCB is composed mainly by the following components:
 * [Heaters Control Circuit](https://github.com/floripasat/eps/wiki/Hardware#heaters-control-circuit)
     * [Heaters](https://github.com/floripasat/eps/wiki/Hardware#heaters)
     * [RTDs](https://github.com/floripasat/eps/wiki/Hardware#rtds)
-    * External ADC
+    * [External ADC](https://github.com/floripasat/eps/wiki/Hardware#external-adc)
     * Heaters drivers
 * [MCU](https://github.com/floripasat/eps/wiki/Hardware#mcu)
 * Separation Switches
@@ -75,4 +75,8 @@ The heaters are resistor meshes that generate heat when a current flows through 
 ### RTDs
 
 The resistance temperature detectors are special resistors whose resistance are very sensitive to the temperature, and this relation is known. By flowing a current through them and measuring the voltage across its terminals it is possible to determine the resistance and, consequently, the temperature. The RTDs used here are [PT1000](http://www.mouser.com/ds/2/619/L220_HST-USA-270854.pdf) sensors.
+
+### External ADC
+
+The [ADS1248](http://www.ti.com/lit/ds/symlink/ads1248.pdf) chip generates a precise reference current to the RTDs, and samples the voltage proportional to the temperature established over the sensors. This voltage is converted to digital data and sent to the MCU via SPI protocol.
 
