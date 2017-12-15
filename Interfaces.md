@@ -72,4 +72,35 @@ Kill-Switches Connectors
     </tr>
 </table> 
 
+## External Batteries Charger Connector
+
+<table style="width:100%">
+    <tr>
+        <th rowspan="5"><img src="https://github.com/floripasat/eps/blob/master/images/external_batteries_charger_connector.png" width=250></th>
+        <th> Number </th> 
+        <th> Name </th>
+        <th> Description </th>
+    </tr>
+    <tr>
+        <td align="center"> 1 </td>
+        <td align="center"> Vcharging_batteries </td>
+        <td align="center"> Batteries positive charging pin </td>
+    </tr>
+    <tr>
+        <td align="center"> 2 </td>
+        <td align="center"> Vcharging_batteries </td>
+        <td align="center"> Batteries positive charging pin </td>
+    </tr>
+    <tr>
+        <td align="center"> 3 </td>
+        <td align="center"> PGND </td>
+        <td align="center"> Power Ground </td>
+    </tr>
+    <tr>
+        <td align="center"> 4 </td>
+        <td align="center"> PGND </td>
+        <td align="center"> Power Ground </td>
+    </tr>
+</table> 
+
 
