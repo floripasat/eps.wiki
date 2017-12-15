@@ -15,7 +15,7 @@ The EPC PCB is composed mainly by the following components:
     * [Heaters drivers](https://github.com/floripasat/eps/wiki/Hardware#heaters-drivers)
 * [MCU](https://github.com/floripasat/eps/wiki/Hardware#mcu)
 * [Separation Switches](https://github.com/floripasat/eps/wiki/Hardware#separation-switches)
-* Voltage Regulators
+* [Voltage Regulators](https://github.com/floripasat/eps/wiki/Hardware#voltage-regulators)
 * Interfaces
 
 The following block diagram shows how the main components are distributed:
@@ -87,5 +87,18 @@ The drivers are chopper converters controlled by the MCU, with a PWM frequency o
 ## Separation Switches
 
 These switches are used to separate the solar panels and the batteries from the load during pre-flight and launch. Each one is composed of two [SI4403-CDY-T1-GE3](https://www.vishay.com/docs/67341/si4403cd.pdf) P-channel mosfets in parallel, as a redundancy. When either the RBF is in place or the kill-switches are pressed, the mosfets disconnect the loads from the sources.
+
+## Voltage Regulators
+
+To supply itself and the other modules, the EPS has 6 integrated DC-DC regulators. To supply the Beacon MCU and itself a [TPS5420QDRQ1](http://www.ti.com/lit/ds/symlink/tps5420-q1.pdf) regulator is used, with and output voltage of 3.3 V and 2 A current capability. This regulator is always on.
+
+To power the payload, a [TPS5430QDDARQ1](http://www.ti.com/lit/ds/symlink/tps5430-q1.pdf) regulator is used. It has an output voltage of 5 V and 3 A current capability. The EPS can enable/disable this regulator.
+
+OBDH and the main radio are powered by [TPS5410QDRQ1](http://www.ti.com/lit/ds/symlink/tps5410-q1.pdf) regulator, with an output voltage of 3.3 V and 1 A current capability. The EPS can enable/disable this regulator.
+
+The antenna deployment system has a dedicated regulator ([TPS5420QDRQ1])(http://www.ti.com/lit/ds/symlink/tps5420-q1.pdf), with 3.3 V output voltage and 2 A current capability. This regulator is always on.
+
+Finally, each PA is powered by its own regulator [TPS54540QDDARQ1](http://www.ti.com/lit/ds/symlink/tps5420-q1.pdf), with an output voltage of 5 V and 5 A current capabiity. The Beacon MCU controls its PA regulator enable/disable function and the OBDH MCU controls the main radio PA regulator enable/disable function.
+
 
 
