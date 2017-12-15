@@ -4,13 +4,6 @@
 
 ### [Interfaces](https://github.com/floripasat/eps/wiki/Interfaces)
 
-### First Section
-
-* [Example](https://github.com/floripasat/eps/wiki)
-* [Example 2](https://github.com/floripasat/eps/wiki)
-* [Example 3](https://github.com/floripasat/eps/wiki)
-* [Example 4](https://github.com/floripasat/eps/wiki)
-
 ### [External Hardware](https://github.com/floripasat/eps/wiki/External-Hardware)
 
 * [Solar Panels](https://github.com/floripasat/eps/wiki/External-Hardware#solar-panels)
