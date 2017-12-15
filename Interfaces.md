@@ -2,11 +2,33 @@ The EPS module is connected to other modules using the PC104 connector. The sola
 
 ## Solar Panels Connectors
 
-<img src="https://github.com/floripasat/eps/blob/master/images/solar_panels_connectors.png" width=250>
+<table style="width:100%">
+    <tr>
+        <th rowspan="5"><img src="https://github.com/floripasat/eps/blob/master/images/solar_panels_connectors.png" width=250></th>
+        <th> Number </th> 
+        <th> Name </th>
+        <th> Description </th>
+    </tr>
+    <tr>
+        <td align="center"> 1 </td>
+        <td align="center"> Panel+ </td>
+        <td align="center"> Solar panel positive terminal </td>
+    </tr>
+    <tr>
+        <td align="center"> 2 </td>
+        <td align="center"> Panel+ </td>
+        <td align="center"> Solar panel positive terminal </td>
+    </tr>
+    <tr>
+        <td align="center"> 3 </td>
+        <td align="center"> PGND </td>
+        <td align="center"> Power Ground </td>
+    </tr>
+    <tr>
+        <td align="center"> 4 </td>
+        <td align="center"> PGND </td>
+        <td align="center"> Power Ground </td>
+    </tr>
+</table> 
 
-| Number |  Name  |          Description          |
-|:------:|:------:|:-----------------------------:|
-|    1   | Panel+ | Solar panel positive terminal |
-|    2   | Panel+ | Solar panel positive terminal |
-|    3   |  PGND  |          Power ground         |
-|    4   |  PGND  |          Power ground         |
+
