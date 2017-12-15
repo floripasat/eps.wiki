@@ -208,4 +208,65 @@ Kill-Switches Connectors
     </tr>
 </table>
 
+## External Batteries PCB Connector
+
+<table>
+    <tr>
+        <th rowspan="11"><img src="https://github.com/floripasat/eps/blob/master/images/batteries_pcb_connector.png" width=250></th>
+        <th> Number </th> 
+        <th> Name </th>
+        <th> Description </th>
+    </tr>
+    <tr>
+        <td align="center"> 1 </td>
+        <td align="center"> +Vbat </td>
+        <td align="center"> Batteries positive pin </td>
+    </tr>
+    <tr>
+        <td align="center"> 2 </td>
+        <td align="center"> +Vbat </td>
+        <td align="center"> Batteries positive pin </td>
+    </tr>
+    <tr>
+        <td align="center"> 3 </td>
+        <td align="center"> +Vbat </td>
+        <td align="center"> Batteries positive pin </td>
+    </tr>
+    <tr>
+        <td align="center"> 4 </td>
+        <td align="center"> +Vbat </td>
+        <td align="center"> Batteries positive pin </td>
+    </tr>
+    <tr>
+        <td align="center"> 5 </td>
+        <td align="center"> -Vbat </td>
+        <td align="center"> Batteries negative pin </td>
+    </tr>
+    <tr>
+        <td align="center"> 6 </td>
+        <td align="center"> -Vbat </td>
+        <td align="center"> Batteries negative pin </td>
+    </tr>
+    <tr>
+        <td align="center"> 7 </td>
+        <td align="center"> -Vbat </td>
+        <td align="center"> Batteries negative pin </td>
+    </tr>
+    <tr>
+        <td align="center"> 8 </td>
+        <td align="center"> -Vbat </td>
+        <td align="center"> Batteries negative pin </td>
+    </tr>
+    <tr>
+        <td align="center"> 9 </td>
+        <td align="center"> Vbat_common </td>
+        <td align="center"> Batteries middle connection </td>
+    </tr>
+    <tr>
+        <td align="center"> 10 </td>
+        <td align="center"> Vbat_common </td>
+        <td align="center"> Batteries middle connection </td>
+    </tr>
+</table>
+
 
