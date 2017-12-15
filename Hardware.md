@@ -8,7 +8,7 @@ The EPC PCB is composed mainly by the following components:
     * [Boost converters output voltage](https://github.com/floripasat/eps/wiki/Hardware#boost-converters-output-voltage)
     * [Main power bus voltage](https://github.com/floripasat/eps/wiki/Hardware#main-power-bus-voltage)
 * [Batteries Control Circuit](https://github.com/floripasat/eps/wiki/Hardware#batteries-control-circuit)
-* Heaters Control Circuit
+* [Heaters Control Circuit](https://github.com/floripasat/eps/wiki/Hardware#heaters-control-circuit)
     * Heaters
     * RTDs
     * External ADC
@@ -63,4 +63,8 @@ To generate the voltage reference for the MCU internal ADC the EPS uses a [595-R
 ## Batteries Control Circuit
 
 The FloripaSat batteries are monitored by the [DS2775](https://datasheets.maximintegrated.com/en/ds/DS2775-DS2778.pdf) chip. It measures several parameters and sends them to the EPS MCU via one-wire protocol. Also it automatically protects the batteries against short-circuits, overvoltage and undervoltage situations by switching two mosfets ([FDS6898AZ](http://www.mouser.com/ds/2/149/FDS6898AZ-1008427.pdf)).
+
+## Heaters Control Circuit
+
+The two lithium-ion batteries operate over a specified temperature range and need active heating to work properly in space. The heaters control circuit is composed of the heaters themselves, RTDs, an external ADC and the drivers.
 
