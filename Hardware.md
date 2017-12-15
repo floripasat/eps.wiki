@@ -14,7 +14,7 @@ The EPC PCB is composed mainly by the following components:
     * [External ADC](https://github.com/floripasat/eps/wiki/Hardware#external-adc)
     * [Heaters drivers](https://github.com/floripasat/eps/wiki/Hardware#heaters-drivers)
 * [MCU](https://github.com/floripasat/eps/wiki/Hardware#mcu)
-* Separation Switches
+* [Separation Switches](https://github.com/floripasat/eps/wiki/Hardware#separation-switches)
 * Voltage Regulators
 * Interfaces
 
@@ -83,5 +83,9 @@ The [ADS1248](http://www.ti.com/lit/ds/symlink/ads1248.pdf) chip generates a pre
 ### Heaters Drivers
 
 The drivers are chopper converters controlled by the MCU, with a PWM frequency of 50 kHz. The switches of the chopper converters are [Si4010DY](http://www.vishay.com/docs/62915/si4010dy.pdf) mosfets.
+
+## Separation Switches
+
+These switches are used to separate the solar panels and the batteries from the load during pre-flight and launch. Each one is composed of two [SI4403-CDY-T1-GE3](https://www.vishay.com/docs/67341/si4403cd.pdf) P-channel mosfets in parallel, as a redundancy. When either the RBF is in place or the kill-switches are pressed, the mosfets disconnect the loads from the sources.
 
 
