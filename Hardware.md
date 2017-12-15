@@ -10,7 +10,7 @@ The EPC PCB is composed mainly by the following components:
 * [Batteries Control Circuit](https://github.com/floripasat/eps/wiki/Hardware#batteries-control-circuit)
 * [Heaters Control Circuit](https://github.com/floripasat/eps/wiki/Hardware#heaters-control-circuit)
     * [Heaters](https://github.com/floripasat/eps/wiki/Hardware#heaters)
-    * RTDs
+    * [RTDs](https://github.com/floripasat/eps/wiki/Hardware#rtds)
     * External ADC
     * Heaters drivers
 * [MCU](https://github.com/floripasat/eps/wiki/Hardware#mcu)
@@ -71,4 +71,8 @@ The two lithium-ion batteries operate over a specified temperature range and nee
 ### Heaters
 
 The heaters are resistor meshes that generate heat when a current flows through them.
+
+### RTDs
+
+The resistance temperature detectors are special resistors whose resistance are very sensitive to the temperature, and this relation is known. By flowing a current through them and measuring the voltage across its terminals it is possible to determine the resistance and, consequently, the temperature. The RTDs used here are [PT1000](http://www.mouser.com/ds/2/619/L220_HST-USA-270854.pdf) sensors.
 
