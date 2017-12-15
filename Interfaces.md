@@ -1,0 +1,1 @@
+The EPS module is connected to other modules using the PC104 connector. The solar panels, the kill switches, the remove before flight, the RTDs, the heater, the charging batteries connector and the JTAG pins are connected using Molex Picoblade connectors. The EPS module also has a jumper that connects the MCU VCC to the JTAG VCC and a header to debug the board via UART protocol.
