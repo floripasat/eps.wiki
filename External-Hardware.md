@@ -17,7 +17,20 @@ There are five [P110](https://gomspace.com/UserFiles/Subsystems/datasheet/gs-ds-
 
 ![](https://github.com/floripasat/eps/blob/master/images/batteries_board.png)
 
-The FloripaSat batteries are not on the EPS PCB due to size restrictions. An auxiliary PCB contains the batteries and it is connected to the the EPS PCB using a power header. The Batteries,  [ICR18650-30B](http://gamma.spb.ru/media/pdf/liion-lipolymer-lifepo4-akkumulyatory/ICR18650-30B.pdf),  are two lithium-ion connected in series that supply up to 22.2 Wh. The batteries are fixed in the batteries PCB by a 18650 battery holder. Also, a mechanical holder is placed over the batteries and screwed to the board. One heater is placed around each battery.
+The FloripaSat batteries are not on the EPS PCB due to size restrictions. An auxiliary PCB contains the batteries and it is connected to the the EPS PCB using a power header. The Batteries,  [ICR18650-30B](http://gamma.spb.ru/media/pdf/liion-lipolymer-lifepo4-akkumulyatory/ICR18650-30B.pdf), are two lithium-ion connected in series that supply up to 22.2 Wh. The electrical characteristics are displayed in the Table below.
+
+|         Parameter         	| Value 	| Unit 	|
+|:-----------------------------:|:-------------:|:-----:|
+|      Nominal Capacity     	|  2950 	|  mAh 	|
+|      Nominal Voltage      	|  3.78 	|   V  	|
+|      Charging Voltage     	|  4.35 	|   V  	|
+| Standard Charging Current 	|  1475 	|  mA  	|
+| Max. Charging  Current    	|  2950  	|  mA  	|
+| Max. Discharging Current  	|  5900  	|  mA  	|
+| Discharge cut-off Voltage 	|  2.75  	|  V    |
+| Operating Temperature     	|  0-45  	|  ºC   |
+
+The batteries are fixed in the batteries PCB by a 18650 battery holder. Also, a mechanical holder is placed over the batteries and screwed to the board. One heater is placed around each battery.
 
 [Back to Top](https://github.com/floripasat/eps/wiki/External-Hardware#)
 
