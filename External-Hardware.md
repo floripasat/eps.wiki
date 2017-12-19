@@ -27,13 +27,13 @@ The FloripaSat batteries are not on the EPS PCB due to size restrictions. An aux
 
 The EPS subsystem has an external batteries charger to recharge the batteries before the flight. The board uses a [BQ2057wsn](http://www.ti.com/lit/ds/symlink/bq2057t.pdf) chip that controls the batteries charging procedure. The External Batteries Charger PCB shall be connected to the EPS PCB using wires in the headers. The Table below shows the charger parameters and procedure to perform batteries charging through this PCB.
 
-| Parameter |  Min  | Typical |  Max  | Unit |
-|:---------:|:-----:|:-------:|:-----:|:----:|
-|    Vcc    |  4.5  |         |   15  |   V  |
-|     Vo    | 8.317 |   8.4   | 8.484 |   V  |
-|    Vsns   | 113.6 |   125   | 137.5 |  mV  |
-|    Ireg   | 1.385 |   1.52  | 1.677 |   A  |
-|   Iterm   |  293  |   170   |   48  |  mA  |
+|      Parameter     |  Min  | Typical |  Max  | Unit |
+|:------------------:|:-----:|:-------:|:-----:|:----:|
+|   V<sub>cc</sub>   |  4.5  |         |   15  |   V  |
+|    V<sub>o</sub>   | 8.317 |   8.4   | 8.484 |   V  |
+|   V<sub>sns</sub>  | 113.6 |   125   | 137.5 |  mV  |
+|   I<sub>reg</sub>  | 1.385 |   1.52  | 1.677 |   A  |
+|  I<sub>term</sub>  |  293  |   170   |   48  |  mA  |
 
 [Back to Top](https://github.com/floripasat/eps/wiki/External-Hardware#)
 
