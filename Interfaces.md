@@ -1,4 +1,4 @@
-The EPS module is connected to other modules using the PC104 connector. The solar panels, the kill switches, the remove before flight, the RTDs, the heater, the charging batteries connector and the JTAG pins are connected using Molex Picoblade connectors. The EPS module also has a jumper that connects the MCU VCC to the JTAG VCC and a header to debug the board via UART protocol. In the following sections each connector is detailed, with a picture showing the location on the EPS PCB and a table explaining each pin function.
+The EPS module is connected to the other modules using the PC104 connector. The solar panels, the kill-switches, the remove before flight, the RTDs, the heater, the batteries charger connector and the JTAG pins are connected using Molex Picoblade connectors. The EPS module also has a jumper that connects the MCU VCC to the JTAG VCC and a header to debug the board via UART protocol. In the following sections each connector is detailed, with a picture showing the location on the EPS PCB and a table explaining each pin function.
 
 ## Solar Panels Connectors
 
@@ -42,32 +42,32 @@ Kill-Switches Connectors
     </tr>
     <tr>
         <td align="center"> 1 </td>
-        <td align="center"> Common Kill Switch </td>
+        <td align="center"> Common Kill-Switch </td>
         <td align="center"> Mosfet Gate Connection </td>
     </tr>
     <tr>
         <td align="center"> 2 </td>
-        <td align="center"> Common Kill Switch </td>
+        <td align="center"> Common Kill-Switch </td>
         <td align="center"> Mosfet Gate Connection </td>
     </tr>
     <tr>
         <td align="center"> 3 </td>
-        <td align="center"> NO Kill Switch </td>
-        <td align="center"> +Vbat connection </td>
+        <td align="center"> NO Kill-Switch </td>
+        <td align="center"> +V<sub>bat</sub> connection </td>
     </tr>
     <tr>
         <td align="center"> 4 </td>
-        <td align="center"> NO Kill Switch </td>
-        <td align="center"> +Vbat connection </td>
+        <td align="center"> NO Kill-Switch </td>
+        <td align="center"> +V<sub>bat</sub> connection </td>
     </tr>
     <tr>
         <td align="center"> 5 </td>
-        <td align="center"> NC Kill Switch </td>
+        <td align="center"> NC Kill-Switch </td>
         <td align="center"> PGND pull-down connection </td>
     </tr>
     <tr>
         <td align="center"> 6 </td>
-        <td align="center"> NC Kill Switch </td>
+        <td align="center"> NC Kill-Switch </td>
         <td align="center"> PGND pull-down connection </td>
     </tr>
 </table> 
@@ -83,12 +83,12 @@ Kill-Switches Connectors
     </tr>
     <tr>
         <td align="center"> 1 </td>
-        <td align="center"> Vcharging_batteries </td>
+        <td align="center"> V<sub>charging_batteries</sub> </td>
         <td align="center"> Batteries positive charging pin </td>
     </tr>
     <tr>
         <td align="center"> 2 </td>
-        <td align="center"> Vcharging_batteries </td>
+        <td align="center"> V<sub>charging_batteries</sub> </td>
         <td align="center"> Batteries positive charging pin </td>
     </tr>
     <tr>
@@ -115,12 +115,12 @@ Kill-Switches Connectors
     <tr>
         <td align="center"> 1 </td>
         <td align="center"> +RBF </td>
-        <td align="center"> Connected to +Vbat </td>
+        <td align="center"> Connected to +V<sub>bat</sub> </td>
     </tr>
     <tr>
         <td align="center"> 2 </td>
         <td align="center"> +RBF </td>
-        <td align="center"> Connected to +Vbat </td>
+        <td align="center"> Connected to +V<sub>bat</sub> </td>
     </tr>
     <tr>
         <td align="center"> 3 </td>
@@ -246,52 +246,52 @@ Kill-Switches Connectors
     </tr>
     <tr>
         <td align="center"> 1 </td>
-        <td align="center"> +Vbat </td>
+        <td align="center"> +V<sub>bat</sub> </td>
         <td align="center"> Batteries positive pin </td>
     </tr>
     <tr>
         <td align="center"> 2 </td>
-        <td align="center"> +Vbat </td>
+        <td align="center"> +V<sub>bat</sub> </td>
         <td align="center"> Batteries positive pin </td>
     </tr>
     <tr>
         <td align="center"> 3 </td>
-        <td align="center"> +Vbat </td>
+        <td align="center"> +V<sub>bat</sub> </td>
         <td align="center"> Batteries positive pin </td>
     </tr>
     <tr>
         <td align="center"> 4 </td>
-        <td align="center"> +Vbat </td>
+        <td align="center"> +V<sub>bat</sub> </td>
         <td align="center"> Batteries positive pin </td>
     </tr>
     <tr>
         <td align="center"> 5 </td>
-        <td align="center"> -Vbat </td>
+        <td align="center"> -V<sub>bat</sub> </td>
         <td align="center"> Batteries negative pin </td>
     </tr>
     <tr>
         <td align="center"> 6 </td>
-        <td align="center"> -Vbat </td>
+        <td align="center"> -V<sub>bat</sub> </td>
         <td align="center"> Batteries negative pin </td>
     </tr>
     <tr>
         <td align="center"> 7 </td>
-        <td align="center"> -Vbat </td>
+        <td align="center"> -V<sub>bat</sub> </td>
         <td align="center"> Batteries negative pin </td>
     </tr>
     <tr>
         <td align="center"> 8 </td>
-        <td align="center"> -Vbat </td>
+        <td align="center"> -V<sub>bat</sub> </td>
         <td align="center"> Batteries negative pin </td>
     </tr>
     <tr>
         <td align="center"> 9 </td>
-        <td align="center"> Vbat_common </td>
+        <td align="center"> V<sub>bat_common</sub> </td>
         <td align="center"> Batteries middle connection </td>
     </tr>
     <tr>
         <td align="center"> 10 </td>
-        <td align="center"> Vbat_common </td>
+        <td align="center"> V<sub>bat_common</sub> </td>
         <td align="center"> Batteries middle connection </td>
     </tr>
 </table>
@@ -307,12 +307,12 @@ Kill-Switches Connectors
     </tr>
     <tr>
         <td align="center"> 1 </td>
-        <td align="center"> Vmain_power </td>
+        <td align="center"> V<sub>main_power</sub> </td>
         <td align="center"> Heater 1 positive connection </td>
     </tr>
     <tr>
         <td align="center"> 2 </td>
-        <td align="center"> Vmain_power </td>
+        <td align="center"> V<sub>main_power</sub> </td>
         <td align="center"> Heater 1 positive connection </td>
     </tr>
     <tr>
@@ -327,12 +327,12 @@ Kill-Switches Connectors
     </tr>
     <tr>
         <td align="center"> 5 </td>
-        <td align="center"> Vmain_power </td>
+        <td align="center"> V<sub>main_power</sub> </td>
         <td align="center"> Heater 2 positive connection </td>
     </tr>
     <tr>
         <td align="center"> 6 </td>
-        <td align="center"> Vmain_power </td>
+        <td align="center"> V<sub>main_power</sub> </td>
         <td align="center"> Heater 2 positive connection </td>
     </tr>
     <tr>
