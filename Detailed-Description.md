@@ -43,7 +43,7 @@ The solar panels voltage measurement circuit is composed by a voltage divider an
 
 ### Boost Converters Output Voltage
 
-The boost converters output voltage measurement circuit very similar to the [solar panels voltages measurement circuit](https://github.com/floripasat/eps/wiki/Detailed-Description#solar-panels-voltages), with the exception that the voltage divider is composed by a 300 kΩ resistor and an 100 kΩ resistor.
+The boost converters output voltage measurement circuit is very similar to the [solar panels voltages measurement circuit](https://github.com/floripasat/eps/wiki/Detailed-Description#solar-panels-voltages), with the exception that the voltage divider is composed by a 300 kΩ resistor and an 100 kΩ resistor.
 
 ### Main Power Bus Voltage
 
@@ -52,7 +52,7 @@ The main power bus voltage measurement circuit is identical to the [boost conver
 ## MCU
 
 The MCU consists of a CPU, RAM Memory and Flash Memory (used for program storage and non-volatile status registers). The chosen MCU is a low power 16-bit RISC ([MSP430F6659IPZ](http://www.ti.com/lit/ds/symlink/msp430f6659.pdf)) from Texas Instruments. It contains seven power consumption operation modes, four 16-bit timers, 12-bit ADC and DAC, six universal serial communication interfaces (USCIs), a real-time clock (RTC) block and up to 74 I/O pins.
-It uses a [ECS-.327-12.5-34S-TR](http://www.ecsxtal.com/store/pdf/ECX_34S.pdf) 32.768kHz external crystal and a [581-CX3225CA32DHSSCC](http://www.mouser.com/ds/2/40/cx3225ca_e-1076342.pdf) 32MHz external crystal. 
+It uses a [ECS-.327-12.5-34S-TR](http://www.ecsxtal.com/store/pdf/ECX_34S.pdf) 32.768 kHz external crystal and a [581-CX3225CA32DHSSCC](http://www.mouser.com/ds/2/40/cx3225ca_e-1076342.pdf) 32 MHz external crystal. 
 To generate the voltage reference for the MCU internal ADC the EPS uses a [595-REF5025AQDRQ1](http://www.ti.com/lit/ds/symlink/ref5025a-q1.pdf) chip.
 
 ## Batteries Control Circuit
@@ -69,7 +69,7 @@ The heaters are resistor meshes that generate heat when a current flows through 
 
 ### RTDs
 
-The resistance temperature detectors are special resistors whose resistance are very sensitive to the temperature, and this relation is known. By flowing a current through them and measuring the voltage across its terminals it is possible to determine the resistance and, consequently, the temperature. The RTDs used here are [PT1000](http://www.mouser.com/ds/2/619/L220_HST-USA-270854.pdf) sensors.
+The resistance temperature detectors are special resistors whose resistance are very sensitive to the temperature, and this relation is known. By flowing a current through them and measuring the voltage across its terminals, it is possible to determine the resistance and, consequently, the temperature. The RTDs used here are [PT1000](http://www.mouser.com/ds/2/619/L220_HST-USA-270854.pdf) sensors.
 
 ### External ADC
 
@@ -93,5 +93,5 @@ OBDH and the main radio are powered by [TPS5410QDRQ1](http://www.ti.com/lit/ds/s
 
 The antenna deployment system has a dedicated regulator ([TPS5420QDRQ1](http://www.ti.com/lit/ds/symlink/tps5420-q1.pdf)), with 3.3 V output voltage and 2 A current capability. This regulator is always on.
 
-Finally, each PA is powered by its own regulator [TPS54540QDDARQ1](http://www.ti.com/lit/ds/symlink/tps5420-q1.pdf), with an output voltage of 5 V and 5 A current capabiity. The Beacon MCU controls its PA regulator enable/disable function and the OBDH MCU controls the main radio PA regulator enable/disable function.
+Finally, each PA is powered by its own [TPS54540QDDARQ1](http://www.ti.com/lit/ds/symlink/tps5420-q1.pdf) regulator, with an output voltage of 5 V and 5 A current capabiity. The Beacon MCU controls its PA regulator enable/disable function and the OBDH MCU controls the main radio PA regulator enable/disable function.
 
