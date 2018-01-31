@@ -14,7 +14,7 @@
 *Defined by the team.*
 
 6. The batteries shall present a voltage difference of no higher than 25 mV before the series connection.  
-*Defined by the team*.
+*Defined by the team*. 
 
 7. The EPS shall provide power to the FloripaSat’s subsystems considering priority criteria and batteries state of charge.  
 *Defined by the team.*
@@ -47,13 +47,13 @@
 * batteries average current (±5% error); 
 * batteries accumulated current (±5% error); 
 * EPS temperature (±2°C error); 
-* number of charge/discharge cycles of the batteries (0% error).
+* number of charge/discharge cycles of the batteries (0% error).  
 *Defined by the team.*
 
 16. The batteries monitoring chip shall provide information about state of charge/discharge control.  
 *Defined by the team.*
 
-17. The batteries monitoring chip shall provide information about state of charge of the battery.  
+17. The batteries monitoring chip shall provide information about state of charge of the battery.   
 *Defined by the team.*
 
 18. The EPS shall have batteries overvoltage protection: the protection mosfet shall be opened when the batteries voltage is over 8.7V ± 5%.  
@@ -65,7 +65,7 @@
 20. The EPS shall have batteries overcurrent protection: the protection mosfet shall be opened when the batteries current is over 3.3A ± 5%.  
 *Defined by the team.*
 
-21. The EPS shall be able to cut off the power delivering to all subsystems (excepting itself and the beacon transmitter) in case of critical low batteries state of charge scenarios.  
+21. The EPS shall be able to cut off the power delivering to all subsystems (excepting itself and the beacon transmitter) in case of critical low batteries state of charge scenarios.   
 *Defined by the team.*
 
 22. The EPS shall have a batteries heating system controlled by its microcontroller and appropriated power drivers.  
@@ -119,26 +119,26 @@
 38. Every solar panel pair adapted voltage from EPS shall be measured by the EPS microcontroller, with an error of no more than 1.5%.  
 *Defined by the team.*
 
-39. Every solar panel current from EPS shall be measured individually by a current sensor, with an error of no more than 1.5%.
+39. Every solar panel current from EPS shall be measured individually by a current sensor, with an error of no more than 1.5%.  
 *Defined by the team.*
 
-40. Every current sensor output shall be measured by the EPS microcontroller with an error of no more than 1.5%.
+40. Every current sensor output shall be measured by the EPS microcontroller with an error of no more than 1.5%.  
 *Defined by the team.*
 
-41. The step-up converter output shall have a voltage adaptation system for measurements  with an error of no more than 1.5%.
+41. The step-up converter output shall have a voltage adaptation system for measurements  with an error of no more than 1.5%.  
 *Defined by the team.*
 
-42. The step-up converter output shall be measured by the EPS microcontroller with an error of no more than 1.5%.
+42. The step-up converter output shall be measured by the EPS microcontroller with an error of no more than 1.5%.  
 *Defined by the team.*
 
-43. The main power bus shall have a voltage adaptation system for measurements with an error of no more than 1.5%.
+43. The main power bus shall have a voltage adaptation system for measurements with an error of no more than 1.5%.  
 *Defined by the team.*
 
-44.  The main power bus voltage shall be measured by the EPS microcontroller with an error of no more than 1.5%.  
+44.  The main power bus voltage shall be measured by the EPS microcontroller with an error of no more than 1.5%.    
 *Defined by the team.*
 
-45. The EPS shall have an external connector to charge the batteries.  
+45. The EPS shall have an external connector to charge the batteries.   
 *Defined by the team.*
 
-46. The RBF pin shall cut all power to the satellite once it is inserted into the satellite.  
+46. The RBF pin shall cut all power to the satellite once it is inserted into the satellite.   
 *Compliance with CDS 3.3.7.1.*
