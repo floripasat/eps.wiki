@@ -19,7 +19,14 @@
 <a id="7"/> 7. The EPS shall provide power to the FloripaSat’s subsystems considering priority criteria and batteries state of charge.  
 *Defined by the team.*
 
-<a id="8"/> 8. The EPS shall have 7 power buses: 1- Main power bus (batteries voltage ± 200 mV/3A); 2- EPS/Beacon (3V3 ± 200 mV/2A); 3- PA Transceiver Radio (3V3 ± 200 mV/5A); 4- PA Beacon (3V3 ± 200 mV/5A); 5- Antenna Module (3V3 ± 200 mV/2A); 6- OBDH/Transceiver radio/solar panel sensors (3V3 ± 200 mV/1A); 7- RUSH (5V ± 200 mV/3A).  
+<a id="8"/> 8. The EPS shall have 7 power buses: 
+- Main power bus (batteries voltage ± 200 mV/3A); 
+- EPS/Beacon (3V3 ± 200 mV/2A); 
+- PA Transceiver Radio (3V3 ± 200 mV/5A); 
+- PA Beacon (3V3 ± 200 mV/5A); 
+- Antenna Module (3V3 ± 200 mV/2A); 
+- OBDH/Transceiver radio/solar panel sensors (3V3 ± 200 mV/1A); 
+- RUSH (5V ± 200 mV/3A).  
 *Defined by the team.*
 
 <a id="9"/> 9. The EPS shall have a microcontroller in order to perform all its designated tasks.  
