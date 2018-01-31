@@ -26,7 +26,7 @@
 - PA Beacon (3V3 ± 200 mV/5A); 
 - Antenna Module (3V3 ± 200 mV/2A); 
 - OBDH/Transceiver radio/solar panel sensors (3V3 ± 200 mV/1A); 
-- RUSH (5V ± 200 mV/3A).  
+- RUSH (5V ± 200 mV/3A).   
 *Defined by the team.*
 
 <a id="9"/> 9. The EPS shall have a microcontroller in order to perform all its designated tasks.  
