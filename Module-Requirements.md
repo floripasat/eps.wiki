@@ -56,6 +56,7 @@
 * batteries accumulated current (±5% error); 
 * EPS temperature (±2°C error); 
 * number of charge/discharge cycles of the batteries (0% error).  
+
 *Defined by the team.*
 
 <a id="16"/> 16. The batteries monitoring chip shall provide information about state of charge/discharge control.  
