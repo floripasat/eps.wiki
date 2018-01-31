@@ -92,7 +92,7 @@
 <a id="26"/> 26. The EPS shall provide drivers for the batteries heating system. The drivers’ mean output voltage must not differ by more than 5% of the desired value.  
 *Defined by the team.*
 
-<a id="27"/> 27. The EPS shall operate the FloripaSat's batteries charge/discharge processes avoiding unbalanced cell conditions. The voltage difference between the cells during operation should be no more than 50 mV. **Because..**  
+<a id="27"/> 27. The EPS shall operate the FloripaSat's batteries charge/discharge processes avoiding unbalanced cell conditions. The voltage difference between the cells during operation should be no more than 50 mV.  
 *Compliance with CDS 3.3.8.*
 
 <a id="28"/> 28. The EPS shall have a step-up converter to charge the batteries from the solar panels with at least **75%** of efficiency.  
