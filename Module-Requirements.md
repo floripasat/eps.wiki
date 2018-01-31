@@ -95,7 +95,7 @@
 <a id="27"/> 27. The EPS shall operate the FloripaSat's batteries charge/discharge processes avoiding unbalanced cell conditions. The voltage difference between the cells during operation should be no more than 50 mV.  
 *Compliance with CDS 3.3.8.*
 
-<a id="28"/> 28. The EPS shall have a step-up converter to charge the batteries from the solar panels with at least **75%** of efficiency.  
+<a id="28"/> 28. The EPS shall have a step-up converter to charge the batteries from the solar panels with at least 75% of efficiency.  
 *Defined by the team.*
 
 <a id="29"/> 29. The EPS microcontroller shall provide PWM signals to control the step-up converter. The period of the signals must be 2 us ± 5%. The duty cycles must not differ from the desired value by more than 5%.   
