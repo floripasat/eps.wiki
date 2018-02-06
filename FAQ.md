@@ -1,7 +1,9 @@
-How much energy is harvested with solar panels?
+1. What is EPS? What is for?
 
-How much energy is stored in batteries?
+2. How much energy is harvested with solar panels?
 
-How much power can be sourced to other modules?
+3. How much energy is stored in batteries?
 
-What if there is no batteries?
+4. How much power can be sourced to other modules?
+
+5. What if there is no batteries?
