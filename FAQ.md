@@ -13,13 +13,13 @@ The board uses a BQ2057wsn chip that controls the batteries charging procedure.
 
 5. How much power can be sourced to other modules?  
 The Power Consumption Dynamic is approximately 5.4 W. But, each module need a different value for voltage and current:
-* Main power bus (batteries voltage ± 200 mV/3A);
-* EPS/Beacon (3V3 ± 200 mV/2A);
-* PA Transceiver Radio (3V3 ± 200 mV/5A);
-* PA Beacon (3V3 ± 200 mV/5A);
-* Antenna Module (3V3 ± 200 mV/2A);
-* OBDH/Transceiver radio/solar panel sensors (3V3 ± 200 mV/1A);
-* RUSH (5V ± 200 mV/3A).
+* Main power bus: batteries voltage ± 200 mV/3A;
+* EPS/Beacon: 3V3 ± 200 mV/2A;
+* PA Transceiver Radio: 3V3 ± 200 mV/5A;
+* PA Beacon: 3V3 ± 200 mV/5A;
+* Antenna Module: 3V3 ± 200 mV/2A;
+* OBDH/Transceiver radio/solar panel sensors: 3V3 ± 200 mV/1A;
+* RUSH: 5V ± 200 mV/3A.  
 
 
 6. What if there is no batteries?  
