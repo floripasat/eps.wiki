@@ -22,6 +22,6 @@
 
 ### [Data Packets](https://github.com/floripasat/eps/wiki/Data-Packets)
 
-## [FAQ](https://github.com/floripasat/eps/wiki/Tasks)
+## [FAQ](https://github.com/floripasat/eps/wiki/FAQ)
 
 ## [Tutorials](https://github.com/floripasat/eps/wiki/Tutorials)
