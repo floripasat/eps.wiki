@@ -26,15 +26,14 @@ The Power Consumption Dynamic maximum is approximately 5.4 W. But, each module c
 The consume of all system will depend directly from the satellite positioning as well as solar panels.
 
 **7. Why the module use Crystals?**  
-Porque é necessário gerar um sinal PWM em alta frequência para que com este sinal seja possível controlar os conversores dos paineis solares. É importante também porque, com a frequencia dividida, seja possível ulilizar no clock no microcontroladore.  
+Because is necessary generate aPWM signal in high frequency and with this signal, can be possible control the solar panels. It's also important because, with dividing the frequency, can be possible use this divide frequency on clock of microcontroller.
 
 **8. Why use microcontroller MSP430?**  
 Because, has Ultra-low-power design, a robust and flexible system (I2C interfaces, SPI, UART, internal flash memory, timers, ADC ...) and a step-by-step debugging interface through JTAG. Because the timer generate PWM signal.
 
-**9. Why is there a temperature gauge?**
-Como a bateria não funciona em temperaturas muito baixas, é necessário aquecê-las. Para isso, é medido a temperatura para contorar seu aquecimento.
+**9. Why is there a temperature measure?**
+The batteries, doesn't work at low temperatures, so is essential heat this batteries. To control the heating is the motive to know the temperature.
 
 **10. What is the function of the 555 timer?**
-Para controlar os paineis, caso o microcontrolador MSP430 falhar. 
-
+TO control the solar panels, case microcontroller MSP430 fails. 
 
