@@ -1,15 +1,15 @@
 **1. What is EPS? What is for?**  
-Electrical Power System is a subsytem of satellite responsible to collect,stored and distribute for another modules the energy received from six solar panels. The energy received by solar panel is stored in two lithium-ion
+Electrical Power System is a subsytem of satellite responsible to collect stored and distribute for another modules the energy received from six solar panels. The energy received by solar panel is stored in two lithium-ion
 batteries connected is series. To distribute, has integrated DC-DC for each module, this is important because each ones need different voltage and current.
 
 **2. How much energy is harvested with solar panels? How EPS know the current of the solar painels?**  
-The energy is about Vmpp = 4800 mV ± 150 mV; Impp = 500 mA ± 50mA; at Spectrum: AMO WRC = 1367 W/m². To know the current, EPS use a resistor of 0.05 ohm and a High Precision, Low Voltage, Current-Sense Amplifier.
+The energy is approximately Vmpp = 4800 mV ± 150 mV; Impp = 500 mA ± 50mA; at Spectrum: AMO WRC = 1367 W/m². To know the current, EPS use a resistor of 0.05 ohm and a High Precision, Low Voltage, Current-Sense Amplifier.
 
 **3. How much energy is stored in batteries?**  
 The batteries has a nominal voltage of 7.4 V ±200 mV (3.7 V ±100 mV each battery) and electrical charge capacity of 3Ah ± 200mAh.
 
 **4. How it control the charger of batteries?**   
-The board uses a BQ2057wsn chip that controls the batteries charging procedure.
+The board uses a BQ2057wsn chip that controls the batteries charging procedure. **And*
 
 **5. How much power can be sourced to other modules?**  
 The Power Consumption Dynamic is approximately 5.4 W. But, each module need a different value for voltage and current:
