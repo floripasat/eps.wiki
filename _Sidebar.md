@@ -1,5 +1,7 @@
 ## [Home](https://github.com/floripasat/eps/wiki)
 
+## [FAQ](https://github.com/floripasat/eps/wiki/FAQ)
+
 ## [Module Requirements](https://github.com/floripasat/eps/wiki/Module-Requirements)
 
 ## [Hardware](https://github.com/floripasat/eps/wiki/Hardware)
@@ -21,7 +23,5 @@
 ### [Tasks](https://github.com/floripasat/eps/wiki/Tasks)
 
 ### [Data Packets](https://github.com/floripasat/eps/wiki/Data-Packets)
-
-## [FAQ](https://github.com/floripasat/eps/wiki/FAQ)
 
 ## [Tutorials](https://github.com/floripasat/eps/wiki/Tutorials)
