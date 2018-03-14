@@ -39,7 +39,7 @@ The Power Consumption Dynamic maximum is approximately 5.4 W. However, each modu
 The consumption of all systems will come directly from the solar panels, so it will depend on positioning as well.
 
 #### 12. Why does the module use Crystals?
-Because is necessary generate PWM signals in high frequency to control the solar panels boost converters. A fraction of the crystals output is also used as clock by the MCU.
+Because it is necessary to generate PWM signals in high frequency to control the solar panels boost converters. A fraction of the crystals output is also used as clock by the MCU.
 
 #### 13. Why use a MSP430 MCU?
 Because it has Ultra-low-power design, a robust and flexible system (I<sup>2</sup>C interfaces, SPI, UART, internal flash memory, timers, PWMs, ADC ...) and a step-by-step debugging interface through JTAG.
