@@ -26,7 +26,7 @@ A dedicated fuel gauge (DS2775) is used to make the measurements. They are sent 
 They are implemented by two P-channel MOSFETs in parallel, as redundancy. The gates of the MOSFETs are connected to the batteries voltage or to a pulldown resistor depending on the position of the Remove Before Flight and Kill switches.
 
 #### 10. How much power can be sourced to the satellite?
-The Power Consumption Dynamic maximum is approximately 5.4 W. But, each module can sourced a different value for voltage and current:
+The Power Consumption Dynamic maximum is approximately 5.4 W. However, each module can source a different value for voltage and current:
 * Main power bus: batteries voltage/3A;
 * EPS/Beacon: 3V3/2A;
 * PA Transceiver Radio: 3V3/5A;
