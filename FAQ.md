@@ -35,7 +35,7 @@ The Power Consumption Dynamic maximum is approximately 5.4 W. However, each modu
 * OBDH/Transceiver radio/solar panel sensors: 3V3/1A;
 * RUSH: 5V/3A.  
 
-#### 11. What if there is no batteries?
+#### 11. What if there are no batteries?
 The consumption of all systems will come directly from the solar panels, so it will depend on positioning as well.
 
 #### 12. Why does the module use Crystals?
@@ -44,7 +44,7 @@ Because it is necessary to generate PWM signals in high frequency to control the
 #### 13. Why use a MSP430 MCU?
 Because it has Ultra-low-power design, a robust and flexible system (I<sup>2</sup>C interfaces, SPI, UART, internal flash memory, timers, PWMs, ADC ...) and a step-by-step debugging interface through JTAG.
 
-#### 14. Why is there temperature measurements?
+#### 14. Why are there temperature measurements?
 The batteries don't work at low temperatures, so it is essential to heat them. To control the heating, measurements are needed.
 
 #### 15. What is the function of the 555 timer?
