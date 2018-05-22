@@ -11,24 +11,25 @@ The EPS module is connected to the other modules using the PC104 connector. The 
     </tr>
     <tr>
         <td align="center"> 1 </td>
-        <td align="center"> Panel+ </td>
-        <td align="center"> Solar panel positive terminal </td>
+        <td align="center"> PGND </td>
+        <td align="center"> Power Ground </td>
     </tr>
     <tr>
         <td align="center"> 2 </td>
+        <td align="center"> PGND </td>
+        <td align="center"> Power Ground </td>
+    </tr>
+    <tr>
+        <td align="center"> 3 </td>
         <td align="center"> Panel+ </td>
         <td align="center"> Solar panel positive terminal </td>
     </tr>
     <tr>
-        <td align="center"> 3 </td>
-        <td align="center"> PGND </td>
-        <td align="center"> Power Ground </td>
-    </tr>
-    <tr>
         <td align="center"> 4 </td>
-        <td align="center"> PGND </td>
-        <td align="center"> Power Ground </td>
+        <td align="center"> Panel+ </td>
+        <td align="center"> Solar panel positive terminal </td>
     </tr>
+
 </table> 
 
 Kill-Switches Connectors
