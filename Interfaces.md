@@ -32,7 +32,7 @@ The EPS module is connected to the other modules using the PC104 connector. The 
 
 </table> 
 
-Kill-Switches Connectors
+## Kill-Switches Connectors
 
 <table>
     <tr>
