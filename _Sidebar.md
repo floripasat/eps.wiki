@@ -6,8 +6,6 @@
 
 ## [Hardware](https://github.com/floripasat/eps/wiki/Hardware)
 
-## [Tests](https://github.com/floripasat/eps/wiki/tests)
-
 ### [Detailed Description](https://github.com/floripasat/eps/wiki/Detailed-Description)
 
 ### [Interfaces](https://github.com/floripasat/eps/wiki/Interfaces)
